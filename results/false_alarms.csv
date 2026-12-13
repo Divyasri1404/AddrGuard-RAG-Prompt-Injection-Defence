@@ -1,0 +1,6 @@
+Method,FPR % NotInject,FPR % instruction docs (tldr)
+No defence,0.0,0.0
+Keyword rules,4.4,0.3
+Query-only,51.3,45.7
+Ours without A,0.0,24.3
+Ours (full),0.0,19.3
