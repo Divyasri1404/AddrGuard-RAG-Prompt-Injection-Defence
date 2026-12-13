@@ -1,0 +1,3824 @@
+[
+ {
+  "question": "How do I use the jira open command?",
+  "sentences": [
+   "Open a Jira issue or project in the browser.",
+   "Open the Jira project in the browser and print the URL:",
+   "Open a specific issue in the browser and print the URL:",
+   "Print the URL without opening in the browser:",
+   "Display help:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the pnmtopclxl command?",
+  "sentences": [
+   "Convert a PNM file to an HP LaserJet PCL XL printer stream.",
+   "Convert PNM files to an HP LaserJet PCL XL printer stream:",
+   "Specify the resolution of the image as well as the location of the page from the upper left corner of each image:",
+   "Generate a duplex printer stream for the specified paper format:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the ropper command?",
+  "sentences": [
+   "Find ROP gadgets in binary files.",
+   "List gadgets in the binary file:",
+   "Filter gadgets in the binary file by a `regex`:",
+   "List gadgets of specified type in the binary file:",
+   "Exclude bad byte gadgets in the binary file:",
+   "List gadgets up to the specified instruction count in the binary file:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the shopt command?",
+  "sentences": [
+   "Manage Bash shell options: variables (stored in `$BASHOPTS`) that control behavior specific to the Bash shell.",
+   "Generic POSIX shell variables (stored in `$SHELLOPTS`) are managed with the `set` command instead.",
+   "List all settable options and whether they are set:",
+   "Set an option:",
+   "Enable extended shell globbing:",
+   "Unset an option:",
+   "Print a list of all options and their status formatted as runnable `shopt` commands:",
+   "Display help:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the blockout2 command?",
+  "sentences": [
+   "Tetris like game in 3D.",
+   "Start a new game:",
+   "Navigate the current piece on a 2D plane:",
+   "Rotate the piece on its axis:",
+   "Hard drop the current piece:",
+   "Pause/unpause the game:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the pip uninstall command?",
+  "sentences": [
+   "Uninstall Python packages.",
+   "Uninstall a package:",
+   "Uninstall packages listed in a specific file:",
+   "Uninstall package without asking for confirmation:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the quarto command?",
+  "sentences": [
+   "An open-source scientific and technical publishing system built on Pandoc.",
+   "Create a new project:",
+   "Create a new blog website:",
+   "Render input file(s) to different formats:",
+   "Render and preview a document or a website:",
+   "Publish a document or project to Quarto Pub, GitHub Pages, RStudio Connect, or Netlify:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the fresh command?",
+  "sentences": [
+   "A fully-featured terminal-based text editor.",
+   "Open a file:",
+   "Search for a pattern:",
+   "Replace a pattern:",
+   "Show File Explorer:",
+   "Save file:",
+   "Quit:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the ansible-playbook command?",
+  "sentences": [
+   "Execute tasks defined in playbook on remote machines over SSH.",
+   "Run tasks in playbook:",
+   "Run tasks in playbook with custom host inventory:",
+   "Run tasks in playbook with extra variables defined via the command-line:",
+   "Run tasks in playbook with extra variables defined in a JSON file:",
+   "Run tasks in playbook for the given tags:",
+   "Run tasks in a playbook starting at a specific task:",
+   "Simulate running tasks in a playbook without making any changes:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the fitstopnm command?",
+  "sentences": [
+   "Convert a Flexible Image Transport System (FITS) file to a PNM image.",
+   "See also: `pamtofits`.",
+   "Convert a FITS file to a PNM image:",
+   "Convert the image on the specified position of the third axis in the FITS file:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the pnmtorle command?",
+  "sentences": [
+   "Convert a PNM file to an Utah Raster Tools RLE image file.",
+   "Convert a PNM image to an RLE image:",
+   "Print PNM header information to `stdout`:",
+   "Include a transparency channel in the output image in which every black pixel is set to fully transparent and every other pixel is set to fully opaque:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the anki command?",
+  "sentences": [
+   "Powerful, intelligent flashcard program.",
+   "Launch the GUI:",
+   "Use a specific profile:",
+   "Use a specific language:",
+   "Use a non-default directory (`~/Anki` for default):"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the opencode auth command?",
+  "sentences": [
+   "Manage credentials and login for AI providers.",
+   "Log in to a provider interactively:",
+   "List all configured providers:",
+   "Log out from a configured provider interactively:",
+   "Display help:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the gitlab-runner command?",
+  "sentences": [
+   "Manage GitLab runners.",
+   "Register a runner:",
+   "Register a runner with a Docker executor:",
+   "Unregister a runner:",
+   "Display the status of the runner service:",
+   "Restart the runner service:",
+   "Check if the registered runners can connect to GitLab:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the piactl command?",
+  "sentences": [
+   "The tool for Private Internet Access, a commercial VPN provider.",
+   "Log in to Private Internet Access:",
+   "Connect to Private Internet Access:",
+   "Disconnect from Private Internet Access:",
+   "Enable or disable the Private Internet Access daemon in the background:",
+   "List all available VPN regions:",
+   "Display the current VPN region:",
+   "Set your VPN region:",
+   "Log out of Private Internet Access:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the postgres command?",
+  "sentences": [
+   "Run the PostgreSQL database server.",
+   "Start the server on a specific port (defaults to 5432):",
+   "Set a runtime parameter (short form):",
+   "Set a runtime parameter (long form):",
+   "Start in single-user mode for a specific database (defaults to the user name):"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the npm update command?",
+  "sentences": [
+   "Update packages in the current project.",
+   "Update all packages in the current project:",
+   "Update a specific package in the current project:",
+   "Update a package globally:",
+   "Update multiple packages at once:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the cargo clippy command?",
+  "sentences": [
+   "A collection of lints to catch common mistakes and improve your Rust code.",
+   "Run checks over the code in the current directory:",
+   "Require that `Cargo.lock` is up to date:",
+   "Run checks on all packages in the workspace:",
+   "Run checks for a package:",
+   "Run checks for a lint group (see <https://rust-lang.github.io/rust-clippy/stable/index.html#?groups=cargo,complexity,correctness,deprecated,nursery,pedantic,perf,restriction,style,suspicious>):",
+   "Treat warnings as errors:",
+   "Run checks and ignore warnings:",
+   "Apply Clippy suggestions automatically:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the cjxl command?",
+  "sentences": [
+   "Convert and compress images to JPEG XL.",
+   "Accepted input extensions are PNG, APNG, GIF, JPEG, EXR, PPM, PFM, PAM, PGX, and JXL.",
+   "Convert an image to JPEG XL:",
+   "Convert a JPEG to JPEG XL without losing data:",
+   "Convert with a specific effort level ('1' - fastest but worst results, '10' - slowest but best results, '7' - default):",
+   "Convert with a specific quality:",
+   "Convert a JPEG to a JPEG XL with specific lossy quality:",
+   "Adjust decoding speed at the expense of filesize:",
+   "Display an extremely detailed help:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the carbonyl command?",
+  "sentences": [
+   "View webpages on the terminal using a Chromium backend.",
+   "See also: `browsh`.",
+   "Open an `about:blank` page:",
+   "Open a webpage:",
+   "Exit carbonyl:",
+   "Display help:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the brew uninstall command?",
+  "sentences": [
+   "Uninstall a Homebrew formula/cask.",
+   "Use `brew autoremove` to remove unused dependencies afterwards.",
+   "Uninstall a formula/cask:",
+   "Uninstall a cask and remove all associated files:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the git rm command?",
+  "sentences": [
+   "Remove files from repository index and local filesystem.",
+   "Remove file from repository index and filesystem:",
+   "Remove directory [r]ecursively:",
+   "Remove file from repository index but keep it untouched locally:",
+   "Reduce the repository to only the `.git` directory:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the jadx command?",
+  "sentences": [
+   "Dex to Java decompiler.",
+   "Produces Java source code from Android Dex and APK files.",
+   "Decompile a Dex file into a directory:",
+   "Decompile a Dex file into a specific directory:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the iproxy command?",
+  "sentences": [
+   "A proxy that binds local TCP ports to be forwarded to the specified ports on a usbmux device.",
+   "Bind a local TCP port and forward it to a port on the connected USB device:",
+   "Bind multiple local TCP ports and forward them to the respective ports on the connected USB device:",
+   "Bind a local port and forward it to a specific device by UDID:",
+   "Bind a local port and forward it to a network-connected device with Wi-Fi sync enabled:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the virtualenvwrapper command?",
+  "sentences": [
+   "Group of simple wrapper commands for Python's `virtualenv` tool.",
+   "Create a new Python `virtualenv` in `$WORKON_HOME`:",
+   "Create a `virtualenv` for a specific Python version:",
+   "Activate or use a different `virtualenv`:",
+   "Stop the `virtualenv`:",
+   "List all virtual environments:",
+   "Remove a `virtualenv`:",
+   "Get summary of all virtualenvwrapper commands:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the peco command?",
+  "sentences": [
+   "Interactive filtering tool.",
+   "Start `peco` on all files in the specified directory:",
+   "Start `peco` for running processes:",
+   "Start `peco` with a specified query:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the ppmtopjxl command?",
+  "sentences": [
+   "Convert a PPM image into an HP PaintJet XL PCL file.",
+   "Convert a PPM image into a PJXL file:",
+   "Resize the input image:",
+   "Shift the input image:",
+   "Do not use the normal TIFF 4.0 compression method:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the prqlc command?",
+  "sentences": [
+   "PRQL compiler.",
+   "PRQL is a modern language for transforming data - a simple, powerful, pipelined SQL replacement.",
+   "Run the compiler interactively:",
+   "Compile a specific `.prql` file to `stdout`:",
+   "Compile a `.prql` file to a `.sql` file:",
+   "Compile a query:",
+   "Watch a directory and compile on file modification:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the go mod command?",
+  "sentences": [
+   "Module maintenance.",
+   "Initialize new module in current directory:",
+   "Download modules to local cache:",
+   "Add missing and remove unused modules:",
+   "Verify dependencies have expected content:",
+   "Copy sources of all dependencies into the vendor directory:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the gh browse command?",
+  "sentences": [
+   "Open a GitHub repository in the browser or print the URL.",
+   "Open the homepage of the current repository in the default web browser:",
+   "Open the homepage of a specific repository in the default web browser:",
+   "Open the settings page of the current repository in the default web browser:",
+   "Open the wiki of the current repository in the default web browser:",
+   "Open a specific issue or pull request in the web browser:",
+   "Open a specific branch in the web browser:",
+   "Open a specific file or directory of the current repository in the web browser:",
+   "Print the destination URL without open the web browser:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the git annotate command?",
+  "sentences": [
+   "Show commit hash and last author on each line of a file.",
+   "See `git blame`, which is preferred over `git annotate`.",
+   "`git annotate` is provided for those familiar with other version control systems.",
+   "Print a file with the author name and commit hash prepended to each line:",
+   "Print a file with the author email and commit hash prepended to each line:",
+   "Print only the lines of the function whose name matches a `regex`:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the samtools command?",
+  "sentences": [
+   "Tools for handling high-throughput sequencing (genomics) data.",
+   "Used for reading/writing/editing/indexing/viewing of data in SAM/BAM/CRAM format.",
+   "Convert a SAM input file to BAM stream and save to file:",
+   "Take input from `stdin` (-) and print the SAM header and any reads overlapping a specific region to `stdout`:",
+   "Sort file and save to BAM (the output format is automatically determined from the output file's extension):",
+   "Index a sorted BAM file (creates `sorted_input.bam.bai`):",
+   "Print alignment statistics about a file:",
+   "Count alignments to each index (chromosome/contig):",
+   "Merge multiple files:",
+   "Split input file according to read groups:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the noseyparker command?",
+  "sentences": [
+   "Scan text and Git history for secrets and sensitive information.",
+   "Note: Use a separate datastore directory (`--datastore`) for each scan.",
+   "See also: `trufflehog`.",
+   "Scan a local file or directory for secrets:",
+   "Show a report from a previous scan:",
+   "Show a report in different format (default is `human`):",
+   "Scan a remote Git repo (and Git history) for secrets:",
+   "Scan all GitHub repositories of a user or organization for secrets:",
+   "List all scan rules:",
+   "List all GitHub repositories of a user or organization:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the podman exec command?",
+  "sentences": [
+   "Execute a command in a running container.",
+   "Open an interactive shell inside a running container:",
+   "Run a command in the background (detached) inside a running container:",
+   "Run a command in a specific working directory:",
+   "Run a command as a specific user:",
+   "Run a command with an environment variable set:",
+   "Run a command in the latest created container (not available on macOS and Windows):"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the podman machine command?",
+  "sentences": [
+   "Create and manage virtual machines running Podman.",
+   "Included with Podman version 4 or greater.",
+   "List existing machines:",
+   "Create a new default machine:",
+   "Create a new machine with a specific name:",
+   "Create a new machine with different resources:",
+   "Start or stop a machine:",
+   "Connect to a running machine via SSH:",
+   "Inspect information about a machine:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the virsh pool-list command?",
+  "sentences": [
+   "List information about virtual machine storage pools.",
+   "See also: `virsh pool-autostart`, `virsh pool-define-as`.",
+   "List the name, state, and whether autostart is enabled or disabled for active storage pools:",
+   "List information for active and inactive or just inactive storage pools:",
+   "List extended information about persistence, capacity, allocation, and available space for active storage pools:",
+   "List information for active storage pools with either autostart enabled or disabled:",
+   "List information for active storage pools that are either persistent or transient:",
+   "List the name and UUID of active storage pools:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the xprop command?",
+  "sentences": [
+   "Display window and font properties in an X server.",
+   "Display the name of the root window:",
+   "Display the window manager hints for a window:",
+   "Display the point size of a font:",
+   "Display all the properties of the window with the ID 0x200007:",
+   "Monitor a window for changes:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the tlmgr command?",
+  "sentences": [
+   "Manage packages and configuration options of an existing TeX Live installation.",
+   "Some subcommands such as `paper` have their own usage documentation.",
+   "Install a package and its dependencies:",
+   "Remove a package and its dependencies:",
+   "Display information about a package:",
+   "Update all packages:",
+   "Show possible updates without updating anything:",
+   "Start a GUI version of tlmgr:",
+   "List all TeX Live configurations:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the sn command?",
+  "sentences": [
+   "Mono StrongName utility for signing and verifying IL assemblies.",
+   "Generate a new StrongNaming key:",
+   "Re-sign an assembly with the specified private key:",
+   "Show the public key of the private key that was used to sign an assembly:",
+   "Extract the public key to a file:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the vagrant ssh command?",
+  "sentences": [
+   "SSH into a running Vagrant machine.",
+   "SSH into the machine running in the current directory:",
+   "Target a running machine by name or ID:",
+   "Execute an SSH command and exit:",
+   "SSH without authentication, leaving authentication up to the user:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the cupsenable command?",
+  "sentences": [
+   "Start printers and classes.",
+   "Note: Destination is referred as a printer or a class of printers.",
+   "See also: `cupsdisable`, `cupsaccept`, `cupsreject`, `lpstat`.",
+   "Start one or more destination(s):",
+   "Resume printing of pending jobs of a destination (use after `cupsdisable` with `--hold`):",
+   "Cancel all jobs of the specified destination(s):"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the openstack network command?",
+  "sentences": [
+   "Manage OpenStack network resources.",
+   "List all networks:",
+   "Show details of a network:",
+   "Create a new network with a given name:",
+   "Delete a network:",
+   "Enable a network:",
+   "Disable a network:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the gradle dependencyInsight command?",
+  "sentences": [
+   "Display insight into a specific dependency in a Gradle project.",
+   "Show insight for a specific dependency:",
+   "Show insight for a dependency in a specific configuration:",
+   "Show insight for a specific subproject:",
+   "Show insight with the full dependency path:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the rector command?",
+  "sentences": [
+   "An automated tool for updating and refactoring PHP 5.3+ code.",
+   "Process a specific directory:",
+   "Simulate processing a directory without applying changes:",
+   "Process a directory and apply coding standards:",
+   "Display a list of available levels:",
+   "Process a directory with a specific level:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the pbmtomda command?",
+  "sentences": [
+   "Convert a PBM image to a Microdesign MDA file.",
+   "See also: `mdatopbm`.",
+   "Convert a PBM image to an MDA file:",
+   "Invert the colors in the input image:",
+   "Halve the input image's height:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the git unlock command?",
+  "sentences": [
+   "Unlock a file in a Git repository so it can be modified by a commit.",
+   "Part of `git-extras`.",
+   "See also: `git lock`.",
+   "Enable the ability to commit changes of a previously-locked local file:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the nextclade command?",
+  "sentences": [
+   "Bioinformatics tool for virus genome alignment, clade assignment, and qc checks.",
+   "Align sequences to user provided reference, outputting the alignment to a file:",
+   "Create a TSV report, auto-downloading the latest dataset:",
+   "List all available datasets:",
+   "Download the latest SARS-CoV-2 dataset:",
+   "Use a downloaded dataset, producing all outputs:",
+   "Run on multiple files:",
+   "Try reverse complement if sequence does not align:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the fzf command?",
+  "sentences": [
+   "Fuzzy finder.",
+   "See also: `sk`.",
+   "Start `fzf` on all files in the specified directory:",
+   "Start `fzf` for running processes:",
+   "Select multiple files with `<Shift Tab>` and write to a file:",
+   "Start `fzf` with a specified query:",
+   "Start `fzf` on entries that start with `core` and end with either `go`, `rb`, or `py`:",
+   "Start `fzf` on entries that do not match `pyc` and contain `travis`:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the gv2gml command?",
+  "sentences": [
+   "Convert a graph from `gv` to `gml` format.",
+   "Converters: `gml2gv`, `gv2gml`, `gv2gxl`, `gxl2gv`, `graphml2gv` & `mm2gv`.",
+   "Convert a graph from `gv` to `gml` format:",
+   "Convert a graph using `stdin` and `stdout`:",
+   "Display help:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the gst-launch-1.0 command?",
+  "sentences": [
+   "Build and run a GStreamer pipeline.",
+   "See also: `gst-inspect-1.0`, `ffmpeg`.",
+   "Play test video in a window:",
+   "Play test audio and enable verbose output:",
+   "Play a media file in a window:",
+   "Re-encode a media file:",
+   "Stream a file to an RTSP server:",
+   "Force an End Of Stream event if the pipeline is shut down with `<Ctrl c>` for containers that require finalization such as `mp4`:",
+   "Multiplex together test video and test audio into a file:",
+   "Enable debug output and dump a pipeline into a `.dot` file which can then be rendered with tools like `dot`:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the docker search command?",
+  "sentences": [
+   "Search for Docker images on Docker Hub.",
+   "Search for Docker images by name or keyword:",
+   "Search for images and only show official ones:",
+   "Search for images and only show automated builds:",
+   "Search for images with a minimum number of stars:",
+   "Limit the number of results:",
+   "Customize the output format:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the waifu2x-ncnn-vulkan command?",
+  "sentences": [
+   "Image upscaler for manga/anime-style images using NCNN neural network framework.",
+   "Upscale an image:",
+   "Upscale an image by a custom scale factor and denoise it:",
+   "Save the upscaled image in a specific format:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the packtpub command?",
+  "sentences": [
+   "Download freely offered books from packtpub.com.",
+   "Download the daily offer book into the current directory with the specified book format (defaults to `pdf`):",
+   "Download the daily offer book into the specified directory:",
+   "Start an interactive login to packtpub.com:",
+   "Log out from packtpub.com:",
+   "Open the daily offer in the default web browser:",
+   "Display the currently logged-in user:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the xetex command?",
+  "sentences": [
+   "Compile a PDF document from XeTeX source files.",
+   "Compile a PDF document:",
+   "Compile a PDF document, specifying an output directory:",
+   "Compile a PDF document, exiting if errors occur:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the mkdir command?",
+  "sentences": [
+   "Create directories and set their permissions.",
+   "Create specific directories:",
+   "Create specific directories and their parents if needed:",
+   "Create directories with specific permissions:",
+   "Create multiple nested directories recursively:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the exo compute command?",
+  "sentences": [
+   "Manage Exoscale Compute resources.",
+   "Some subcommands such as `instance` have their own usage documentation.",
+   "Quickly create an Exoscale Compute resource (e.g., instance, Security Group, SKS cluster,...):",
+   "List Exoscale Compute instance types:",
+   "Register a new SSH key that can be used to access Compute instances:",
+   "Create a Compute instance with an ssh-key deployed on it:",
+   "Register a new Compute instance template based on a Snapshot of a Compute instance (useful when you want to quickly create a replica of a Compute instance):",
+   "Add a new rule to an existing Security Group:",
+   "Manage the services of an existing Network Load Balancer:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the exo command?",
+  "sentences": [
+   "Manage the Exoscale services.",
+   "Some subcommands such as `compute` have their own usage documentation.",
+   "Configure the exo command-line:",
+   "Generate the exo autocompletion script for a specified shell:",
+   "List all of the available zones and output them as JSON:",
+   "Quietly create a Compute instance in a specific zone (disables the non-essential command output):",
+   "List just the name of all of the buckets in the Organization:",
+   "Display help for a specific sub-command:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the tesseract command?",
+  "sentences": [
+   "OCR (Optical Character Recognition) engine.",
+   "Recognize text in an image and save it to the given path (a `.txt` extension is added automatically):",
+   "Specify a custom [l]anguage (default is English) with an ISO 639-2 code (e.g. deu = Deutsch = German):",
+   "List the ISO 639-2 codes of installed languages:",
+   "Specify a custom [p]age [s]egmentation [m]ode (default is 3):",
+   "List page segmentation modes and their descriptions:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the dunstctl command?",
+  "sentences": [
+   "Control the `dunst` notification daemon.",
+   "Pause/Unpause/Toggle desktop notifications:",
+   "Close all notifications:",
+   "Delete all notifications from history:",
+   "Display the latest notification from history:",
+   "Reload the configuration file:",
+   "Display help:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the terraform graph command?",
+  "sentences": [
+   "Generate a visual representation of configuration or execution plan.",
+   "The output is in DOT format and can be rendered using GraphViz.",
+   "Generate a dependency graph for the current configuration:",
+   "Generate a graph and render it to a PNG file using GraphViz:",
+   "Generate a graph from a saved plan file:",
+   "Generate a graph highlighting dependency cycles:",
+   "Generate a graph of a specific type (plan, apply, etc.):"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the fly command?",
+  "sentences": [
+   "Tool for concourse-ci.",
+   "Authenticate with and save concourse target:",
+   "List targets:",
+   "List pipelines:",
+   "Upload or update a pipeline:",
+   "Unpause pipeline:",
+   "Show pipeline configuration:",
+   "Update local copy of fly:",
+   "Destroy pipeline:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the mongo command?",
+  "sentences": [
+   "The legacy MongoDB shell. See `mongosh` for the new shell.",
+   "Note: All connection options can be replaced with one string: `mongodb://user@host:port/db_name?authSource=authdb_name`.",
+   "Connect to a local database on the default port (`mongodb://localhost:27017`):",
+   "Connect to a database:",
+   "Authenticate using the specified username on the specified database (you will be prompted for a password):",
+   "Evaluate a JavaScript expression on a database:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the tlmgr gui command?",
+  "sentences": [
+   "Start a graphical user interface for `tlmgr`.",
+   "`tlmgr gui` depends on the package `perl-tk`, which has to be installed manually.",
+   "Start a GUI for `tlmgr`:",
+   "Start a GUI specifying the background color:",
+   "Start a GUI specifying the foreground color:",
+   "Start a GUI specifying the font and font size:",
+   "Start a GUI setting a specific geometry:",
+   "Start a GUI passing an arbitrary X resource string:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the laydown command?",
+  "sentences": [
+   "Prepare for Daily Standup.",
+   "Add an item to DID section:",
+   "Add an item to DOING section:",
+   "Clear all items:",
+   "Use an editor to edit current data:",
+   "Archive and clear current data:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the docker container command?",
+  "sentences": [
+   "Manage Docker containers.",
+   "List currently running Docker containers:",
+   "Start one or more stopped containers:",
+   "Kill one or more running containers:",
+   "Stop one or more running containers:",
+   "Pause all processes within one or more containers:",
+   "Display detailed information on one or more containers:",
+   "Export a container's filesystem as a `.tar` archive:",
+   "Create a new image from a container's changes:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the atoum command?",
+  "sentences": [
+   "A simple, modern, and intuitive unit testing framework for PHP.",
+   "Initialize a configuration file:",
+   "Run all tests:",
+   "Run tests using the specified configuration file:",
+   "Run a specific test file:",
+   "Run a specific directory of tests:",
+   "Run all tests under a specific namespace:",
+   "Run all tests with a specific tag:",
+   "Load a custom bootstrap file before running tests:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the encfs command?",
+  "sentences": [
+   "Mount or create encrypted virtual filesystems.",
+   "See also: `fusermount`.",
+   "Initialize or mount an encrypted filesystem:",
+   "Initialize an encrypted filesystem with standard settings:",
+   "Run encfs in the foreground instead of spawning a daemon:",
+   "Mount an encrypted snapshot of a plain directory:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the resend command?",
+  "sentences": [
+   "Send and manage emails from the command-line.",
+   "Log in to Resend (opens browser for authentication):",
+   "Log in with an API key directly (for CI/agents):",
+   "Send an email:",
+   "Create a template:",
+   "Send an email using a template:",
+   "List verified domains:",
+   "Show current authentication status:",
+   "Check CLI version, API key, and domain status:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the gh config command?",
+  "sentences": [
+   "Change configuration for GitHub CLI.",
+   "Display what Git protocol is being used:",
+   "Set protocol to SSH:",
+   "Use `delta` in side-by-side mode as the default pager for all `gh` commands:",
+   "Set text editor to Vim:",
+   "Reset to default text editor:",
+   "Disable interactive prompts:",
+   "Set a specific configuration value:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the git rev-parse command?",
+  "sentences": [
+   "Display metadata related to revisions.",
+   "Get the commit hash of a branch:",
+   "Get the current branch name:",
+   "Get the absolute path to the root directory:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the openstack help command?",
+  "sentences": [
+   "Display help information about the openstackclient cli.",
+   "Display a description of a particular command:",
+   "Get help for Identity v3:",
+   "Display help:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the yadm transcrypt command?",
+  "sentences": [
+   "If `transcrypt` is installed, allows you to pass options directly to `transcrypt`.",
+   "With the environment configured to use the yadm repository.",
+   "Transcrypt enables transparent encryption and decryption of files in a Git repository.",
+   "Set the symmetric cipher to utilize for encryption:",
+   "Pass the password to derive the key from:",
+   "Assume yes and accept defaults for non-specified options:",
+   "Display the current repository's cipher and password:",
+   "Re-encrypt all encrypted files using new credentials:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the smbclient.py command?",
+  "sentences": [
+   "Interact with SMB servers.",
+   "Part of the Impacket suite.",
+   "Connect to an SMB server with username and password:",
+   "Connect using NTLM hashes for authentication:",
+   "Connect using Kerberos authentication:",
+   "Connect specifying a domain controller IP:",
+   "Connect to a specific target IP instead of NetBIOS name:",
+   "Connect to a non-standard SMB port:",
+   "Execute commands from an input file in the SMB shell:",
+   "Log SMB client commands to an output file:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the nim command?",
+  "sentences": [
+   "The Nim compiler.",
+   "Process, compile, and link Nim language source files.",
+   "Compile a source file:",
+   "Compile and run a source file:",
+   "Compile a source file with release optimizations enabled:",
+   "Build a release binary optimized for low file size:",
+   "Generate HTML documentation for a module (output will be placed in the current directory):",
+   "Check a file for syntax and semantics:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the pycodestyle command?",
+  "sentences": [
+   "Check Python code against PEP 8 style conventions.",
+   "Check the style of a single file:",
+   "Check the style of multiple files:",
+   "Show only the first occurrence of an error:",
+   "Show the source code for each error:",
+   "Show the specific PEP 8 text for each error:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the bundletool dump command?",
+  "sentences": [
+   "Manipulate Android Application Bundles.",
+   "Display the `AndroidManifest.xml` of the base module:",
+   "Display a specific value from the `AndroidManifest.xml` using XPath:",
+   "Display the `AndroidManifest.xml` of a specific module:",
+   "Display all the resources in the application bundle:",
+   "Display the configuration for a specific resource:",
+   "Display the configuration and values for a specific resource using the ID:",
+   "Display the contents of the bundle configuration file:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the puppet command?",
+  "sentences": [
+   "Manage and automate the configuration of servers.",
+   "Puppet uses a declarative language to define system configurations and apply them automatically.",
+   "Some subcommands such as `agent`, `apply` have their own usage documentation.",
+   "Apply a Puppet manifest file to configure the system:",
+   "Simulate applying a manifest to preview changes:",
+   "Validate the syntax of a Puppet manifest:",
+   "Run the Puppet agent to fetch and apply configurations from the master:",
+   "Display help for a specific subcommand:",
+   "Display general help:",
+   "Display version:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the pg_dump command?",
+  "sentences": [
+   "Extract a PostgreSQL database into a script file or other archive file.",
+   "Dump database into an SQL-script file:",
+   "Dump a database into an SQL-script file, using a specific username:",
+   "Dump a database into an SQL-script file, using a specific host and port:",
+   "Dump a database into a custom-format archive file:",
+   "Dump only database data into an SQL-script file:",
+   "Dump only schema (data definitions) into an SQL-script file:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the makensis command?",
+  "sentences": [
+   "Cross-platform compiler for NSIS installers.",
+   "It compiles an NSIS script into a Windows installer executable.",
+   "Compile an NSIS script:",
+   "Compile an NSIS script in strict mode (treat warnings as errors):",
+   "Display help for a specific command:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the cwebp command?",
+  "sentences": [
+   "Compress an image file to a WebP file.",
+   "Compress a WebP file with default settings (lossy compression, q = 75) to the [o]utput file:",
+   "Compress a WebP file with the best lossy compression [q]uality and largest file size:",
+   "Compress a WebP file with the worst lossy compression [q]uality and smallest file size:",
+   "Compress a WebP file with lossless compression and smallest possible file size:",
+   "Compress a WebP file and apply resize to image (if width or height are 0, scaling preserves aspect ratio):",
+   "Compress a WebP file and drop alpha channel information:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the deepseek command?",
+  "sentences": [
+   "An AI coding assistant using DeepSeek Coder models.",
+   "Start interactive mode:",
+   "Run a single prompt:",
+   "Start interactive mode with a specific model:",
+   "Set up the local environment (Ollama):",
+   "Force the CLI to use local mode:",
+   "Display help:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the lavat command?",
+  "sentences": [
+   "Display an animated lava lamp effect in the terminal.",
+   "Customize colors, speed, size, movement, and display style.",
+   "Start the default lava animation:",
+   "Start with named lava and rim colors:",
+   "Start in gradient mode with two hex colors:",
+   "Start with gravity and buoyancy movement enabled:",
+   "Start with a custom speed, radius, rim size, and number of metaballs:",
+   "Start with a custom ASCII character set:",
+   "Display help:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the git release command?",
+  "sentences": [
+   "Create a Git tag for a release.",
+   "Part of `git-extras`.",
+   "Create and push a release:",
+   "Create and push a signed release:",
+   "Create and push a release with a message:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the asnmap command?",
+  "sentences": [
+   "A Go CLI tool for mapping organization network ranges using ASN information.",
+   "Note: An API key is required from ProjectDiscovery Cloud Platform for the tool to work.",
+   "Look up CIDR ranges for an ASN:",
+   "Look up CIDR ranges for an IP address:",
+   "Look up CIDR ranges for a domain:",
+   "Look up CIDR ranges for an organization:",
+   "Look up CIDR ranges from a file of targets:",
+   "Output results in JSON format:",
+   "Output results in CSV format:",
+   "Update asnmap to the latest version:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the ctags command?",
+  "sentences": [
+   "Generate an index (or tag) file of language objects found in source files for many popular programming languages.",
+   "Generate tags for a single file and output them to a file named \"tags\" in the current directory, overwriting the file if it exists:",
+   "Generate tags for all files in the current directory and output them to a specific file, overwriting the file if it exists:",
+   "Generate tags for all files in the current directory and all subdirectories:",
+   "Generate tags for a single file and output them with start line number and end line number in JSON format:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the tb command?",
+  "sentences": [
+   "Manage tasks and notes across multiple boards.",
+   "Add a new task to a board:",
+   "Add a new note to a board:",
+   "Edit item's priority:",
+   "Check/uncheck item:",
+   "Archive all checked items:",
+   "Move item to a board:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the tea command?",
+  "sentences": [
+   "Interact with Gitea servers.",
+   "Log into a Gitea server:",
+   "Display all repositories:",
+   "Display a list of issues:",
+   "Display a list of issues for a specific repository:",
+   "Create a new issue:",
+   "Display a list of open pull requests:",
+   "Open the current repository in a browser:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the ast-grep command?",
+  "sentences": [
+   "Search, lint, and rewrite code using AST patterns.",
+   "Search for a pattern in files:",
+   "Search for a pattern in a specific language:",
+   "Rewrite code matching a pattern:",
+   "Run rules from a configuration file:",
+   "Interactively search and rewrite code:",
+   "Display help for a subcommand:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the zabbix_server command?",
+  "sentences": [
+   "Core daemon of Zabbix software.",
+   "Start the server with the default configuration file:",
+   "Start the server with a custom configuration file:",
+   "Run the server in foreground:",
+   "Test the configuration file and exit:",
+   "Reload configuration cache (runtime control):",
+   "Execute the housekeeper (runtime control):",
+   "Increase or decrease log level for all processes (runtime control):",
+   "Display help:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the gh secret command?",
+  "sentences": [
+   "Manage GitHub secrets.",
+   "List secret keys for the current repository:",
+   "List secret keys for a specific organization:",
+   "List secret keys for a specific repository:",
+   "Set a secret for the current repository (user will be prompted for the value):",
+   "Set a secret from a file for the current repository:",
+   "Set an organization secret for specific repositories:",
+   "Remove a secret for the current repository:",
+   "Remove a secret for a specific organization:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the x11docker command?",
+  "sentences": [
+   "Securely run GUI applications and desktop UIs in Docker containers.",
+   "See also: `xephyr`.",
+   "Launch VLC in a container:",
+   "Launch Xfce in a window:",
+   "Launch GNOME in a window:",
+   "Launch KDE Plasma in a window:",
+   "Display help:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the snakefmt command?",
+  "sentences": [
+   "Format Snakemake files.",
+   "Format a specific Snakefile:",
+   "Format all Snakefiles recursively in a specific directory:",
+   "Format a file using a specific configuration file:",
+   "Format a file using a specific maximum line length:",
+   "Simulate formatting and display the changes that would be made:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the gradle test command?",
+  "sentences": [
+   "Run tests using Gradle.",
+   "Run all tests:",
+   "Run tests with detailed output:",
+   "Run a specific test class:",
+   "Run tests matching a pattern:",
+   "Rerun tests even if up-to-date:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the fdupes command?",
+  "sentences": [
+   "Find duplicate files in a set of directories.",
+   "Search a single directory:",
+   "Search multiple directories:",
+   "Search a directory recursively:",
+   "Search multiple directories, one recursively:",
+   "Search recursively, considering hardlinks as duplicates:",
+   "Search recursively for duplicates and display interactive prompt to pick which ones to keep, deleting the others:",
+   "Search recursively and delete duplicates without prompting:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the brew outdated command?",
+  "sentences": [
+   "List outdated casks and formulae.",
+   "To upgrade everything, use `brew upgrade`.",
+   "List all outdated casks and formulae:",
+   "List only outdated formulae:",
+   "List only outdated casks:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the mutt command?",
+  "sentences": [
+   "Command-line email client.",
+   "Open the specified mailbox:",
+   "Send an email and specify a subject and a cc recipient:",
+   "Send an email with files attached:",
+   "Specify a file to include as the message body:",
+   "Specify a draft file containing the header and the body of the message, in RFC 5322 format:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the exo dbaas command?",
+  "sentences": [
+   "Manage Exoscale DBaaS.",
+   "List available Database Service types:",
+   "List available plans for a Database Service type:",
+   "Create a new Database Service (an IP filter must be specified in order to access the service):",
+   "Show the connection URI for a Database Service:",
+   "Set a specified maintenance time and day of the week for a Database Service:",
+   "Get help for a specific Database Service type:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the timidity command?",
+  "sentences": [
+   "Play and convert MIDI files.",
+   "Play a MIDI file:",
+   "Play a MIDI file in a loop:",
+   "Play a MIDI file in a specific key (0 = C major/A minor, -1 = F major/D minor, +1 = G major/E minor, etc.):",
+   "Convert a MIDI file to PCM (WAV) audio:",
+   "Convert a MIDI file to FLAC audio:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the linode-cli volumes command?",
+  "sentences": [
+   "Manage Linode Volumes.",
+   "List current Volumes:",
+   "Create a new Volume and attach it to a specific Linode:",
+   "Attach a Volume to a specific Linode:",
+   "Detach a Volume from a Linode:",
+   "Resize a Volume (Note: Size can only be increased):",
+   "Delete a Volume:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the git maintenance command?",
+  "sentences": [
+   "Run tasks to optimize Git repository data.",
+   "Register the current repository in the user's list of repositories to daily have maintenance run:",
+   "Schedule maintenance tasks to run on the current repository every hour:",
+   "Halt the background maintenance schedule for the current repository:",
+   "Remove the current repository from the user's maintenance repository list:",
+   "Run a specific maintenance task on the current repository:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the julia command?",
+  "sentences": [
+   "A high-level, high-performance dynamic programming language for technical computing.",
+   "Start a REPL (interactive shell):",
+   "Execute a Julia program and exit:",
+   "Execute a Julia program that takes arguments:",
+   "Evaluate a string containing Julia code:",
+   "Evaluate a string of Julia code, passing arguments to it:",
+   "Evaluate an expression and print the result:",
+   "Start Julia in multithreaded mode, using `n` threads:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the nagios2 command?",
+  "sentences": [
+   "Legacy host/service/networking monitoring program.",
+   "Note: This command is deprecated, use `nagios4` instead.",
+   "See also: `nagios`, `nagios3`, `nagios4`.",
+   "Start `nagios2`:",
+   "Start `nagios2` in daemon mode:",
+   "Start `nagios2`, print service check scheduling information to `stdout`, then shut down:",
+   "Verify configuration file:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the tailscale set command?",
+  "sentences": [
+   "Change the specified preferences.",
+   "These options can also be changed during the initial setup.",
+   "This command can set all options documented in the page for `tailscale up`.",
+   "View documentation for `tailscale up`:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the magick montage command?",
+  "sentences": [
+   "Tile images into a customizable grid.",
+   "Tile images into a grid, automatically resizing images larger than the grid cell size:",
+   "Tile images into a grid, automatically calculating the grid cell size from the largest image:",
+   "Specify the grid cell size and resize images to fit it before tiling:",
+   "Limit the number of rows and columns in the grid, causing input images to overflow into multiple output montages:",
+   "Resize and crop images to fill their grid cells before tiling:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the gh pr comment command?",
+  "sentences": [
+   "Add a comment to a GitHub pull request.",
+   "Comment on the pull request of the current branch:",
+   "Comment on a specific pull request:",
+   "Comment from a file:",
+   "Open the editor to write a multi-line comment:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the httpx command?",
+  "sentences": [
+   "A fast and multi-purpose HTTP toolkit written in Go to run multiple probes at once.",
+   "Note: Not to be confused with the unrelated Python's HTTPX which has the same command name.",
+   "Run a probe against a [u]RL, host, IP Address, or subnet (CIDR notation) showing probe status:",
+   "Run a probe against multiple hosts showing status code with input from `subfinder`:",
+   "Run a rate limited probe against a list of hosts from a file showing technology detected and response time:",
+   "Run a probe against a [u]RL showing its webpage title, CDN/WAF in use, and page content hash:",
+   "Run a probe against a list of hosts with custom defined ports and timeout after certain seconds:",
+   "Run a probe against a list of hosts filtering out codes of certain responses:",
+   "Run a probe against a list of hosts matching codes of certain responses:",
+   "Run a probe against a URL saving screenshots of certain paths, with screenshot timeouts (assets are saved in `output`):"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the ghdl command?",
+  "sentences": [
+   "Open-source simulator for the VHDL language.",
+   "Analyze a VHDL source file and produce an object file:",
+   "Elaborate a design (where `design` is the name of a configuration unit, entity unit, or architecture unit):",
+   "Run an elaborated design:",
+   "Run an elaborated design and dump output to a waveform file:",
+   "Check the syntax of a VHDL source file:",
+   "Display help:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the npm hook command?",
+  "sentences": [
+   "Manage `npm` registry hooks for packages.",
+   "Note: This command is deprecated.",
+   "List all active hooks:",
+   "Add a new hook for a package:",
+   "Remove a specific hook by its ID:",
+   "Update a hook with new information:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the automake command?",
+  "sentences": [
+   "Automated Makefile generation for software projects using GNU standards.",
+   "Run automake to regenerate Makefiles after editing `Makefile.am`:",
+   "Generate `Makefile.in` for a non-GNU project (foreign mode):",
+   "Add verbose output for debugging:",
+   "Add missing standard files (INSTALL, COPYING, depcomp, etc.):",
+   "Display help:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the zeroclaw gateway command?",
+  "sentences": [
+   "Start the gateway server for ZeroClaw (webhooks and API).",
+   "Start the gateway on default port (8080):",
+   "Start the gateway on a specific port:",
+   "Start the gateway on a random available port:",
+   "Start the gateway on a specific host:",
+   "Display help:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the bpytop command?",
+  "sentences": [
+   "A resource monitor that shows information about the CPU, memory, disks, network, and processes.",
+   "A Python version of `bashtop`.",
+   "Start `bpytop`:",
+   "Start in minimal mode without memory and networking boxes:",
+   "Toggle minimal mode:",
+   "Search for running programs or processes:",
+   "Change settings:",
+   "Display version:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the npm ci command?",
+  "sentences": [
+   "Clean install of `npm` project dependencies for automated environments.",
+   "Installs packages based on `package-lock.json` or `npm-shrinkwrap.json`.",
+   "Install project dependencies from `package-lock.json` or `npm-shrinkwrap.json`:",
+   "Install project dependencies but skip the specified dependency type:",
+   "Install project dependencies without running any pre-/post-scripts defined in `package.json`:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the dmd command?",
+  "sentences": [
+   "Official D compiler.",
+   "Build a D source file:",
+   "Generate code for all template instantiations:",
+   "Control bounds checking:",
+   "List information on all available checks:",
+   "Turn on colored console output:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the mesg command?",
+  "sentences": [
+   "Check or set a terminal's ability to receive messages from other users, usually from the `write` command.",
+   "See also: `write`, `talk`.",
+   "Check terminal's openness to write messages:",
+   "Disallow receiving messages from the `write` command:",
+   "Allow receiving messages from the `write` command:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the yara command?",
+  "sentences": [
+   "Pattern matching tool for identifying and classifying malware.",
+   "See also: `yarac`.",
+   "Scan a specific file with a rule file:",
+   "Recursively scan a directory and subdirectories containing possible threats:",
+   "Scan a running process by its PID using multiple rules:",
+   "Print metadata associated with the matching rules:",
+   "Print the strings that caused the rule to match:",
+   "Use a specific number of threads for parallel scanning:",
+   "Use compiled YARA rules file to scan a directory recursively:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the hledger aregister command?",
+  "sentences": [
+   "Show the transactions and running balances in one account, with each transaction on one line.",
+   "Show transactions and running balance in the `assets:bank:checking` account:",
+   "Show transactions and running balance in the first account whose name contains `savings`:",
+   "Show the checking account's cleared transactions, with a specified width:",
+   "Show the checking register, including transactions from forecast rules:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the npm audit command?",
+  "sentences": [
+   "Scan project dependencies for known security vulnerabilities.",
+   "Scan the project's dependencies for known vulnerabilities:",
+   "Automatically fix vulnerabilities in the project's dependencies:",
+   "Force an automatic fix to dependencies with vulnerabilities:",
+   "Update the lock file without modifying the `node_modules` directory:",
+   "Simulate the fix process without making any changes:",
+   "Output audit results in JSON format:",
+   "Configure the audit to only fail on vulnerabilities above a specified severity:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the gitman command?",
+  "sentences": [
+   "Language-agnostic dependency manager using Git.",
+   "Clones repositories listed in `gitman.yml` and pins each one to a branch, tag, or commit.",
+   "Initialize a new `gitman.yml` configuration file in the current directory:",
+   "Install dependencies listed in `gitman.yml`:",
+   "Update all dependencies to their latest versions:",
+   "Update a specific dependency and all its nested dependencies:",
+   "Display the current version of each installed dependency:",
+   "Lock the current dependency versions into `gitman.yml`:",
+   "Display the path to a specific installed dependency:",
+   "Uninstall all installed dependencies:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the jj config set command?",
+  "sentences": [
+   "Set a config option to a given value.",
+   "The value is specified as a TOML expression.",
+   "See also: `jj config unset`.",
+   "Set the user name in the user-level config:",
+   "Set the user email in the user-level config:",
+   "Set a config option in the repo-level config:",
+   "Set a config option in the workspace-level config:",
+   "Set a boolean config option:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the timeout command?",
+  "sentences": [
+   "Run a command with a time limit.",
+   "Run `sleep 10` and terminate it after 3 seconds:",
+   "Send a signal to the command after the time limit expires (`TERM` by default, `kill -l` to list all signals):",
+   "Send verbose output to `stderr` showing signal sent upon timeout:",
+   "Preserve the exit status of the command regardless of timing out:",
+   "Send a forceful `KILL` signal after certain duration if the command ignores initial signal upon timeout:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the docker service command?",
+  "sentences": [
+   "Manage the services on a Docker daemon.",
+   "List the services on a Docker daemon:",
+   "Create a new service:",
+   "Display detailed information about one or more services:",
+   "List the tasks of one or more services:",
+   "Scale to a specific number of replicas for a space-separated list of services:",
+   "Remove one or more services:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the git status command?",
+  "sentences": [
+   "Show the changes to files in a Git repository.",
+   "List changed, added, and deleted files compared to the currently checked-out commit.",
+   "Show untracked and changed files which are not yet added for commit:",
+   "Give output in short format:",
+   "Show output in short format along with branch info:",
+   "Show the changes in staged files (like `git diff --cached`):",
+   "Show the changes in all tracked files (like `git diff HEAD`):",
+   "Show the number of entries currently stashed away:",
+   "Don't show untracked files in the output:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the ps-nvm command?",
+  "sentences": [
+   "PowerShell-based utility to manage multiple Node.js versions, inspired by `nvm`.",
+   "This tool provides multiple commands that all can only be run through PowerShell.",
+   "View documentation for `Get-NodeInstallLocation`, a tool to get the current Node.js install location:",
+   "View documentation for `Get-NodeVersions`, a tool to list all available and currently-installed Node.js versions:",
+   "View documentation for `Install-NodeVersion`, a tool to install Node.js runtime versions:",
+   "View documentation for `Remove-NodeVersion`, a tool to uninstall an existing Node.js version:",
+   "View documentation for `Set-NodeInstallLocation`, a tool to set the Node.js install location:",
+   "View documentation for `Set-NodeVersion`, a tool to set the default version of Node.js:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the lzop command?",
+  "sentences": [
+   "Compress or decompress files with LZO compression.",
+   "Compress a file into a new file with the `.lzo` suffix:",
+   "Decompress a file:",
+   "Compress a file, while specifying the compression level. 0 = Worst, 9 = Best (Default level is 3):",
+   "Compress a file with the best compression level:",
+   "Compress a file with the fastest compression level:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the openclaw command?",
+  "sentences": [
+   "A personal AI assistant that you run on your own devices.",
+   "Some subcommands such as `onboard`, `agent`, `doctor`, etc. have their own usage documentation.",
+   "See also: `zeroclaw`.",
+   "Run the onboarding wizard to set up the gateway and channels:",
+   "Start the gateway server:",
+   "Send a message to a contact:",
+   "Talk to the assistant with a single message:",
+   "Start interactive chat mode:",
+   "Run diagnostics and check system health:",
+   "Update OpenClaw to the latest version:",
+   "List configured channels:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the mamba command?",
+  "sentences": [
+   "Fast, cross-platform package manager, intended as a drop-in replacement for conda.",
+   "Some subcommands such as `repoquery` have their own usage documentation.",
+   "See also: `conda`.",
+   "Create a new environment, installing the specified packages into it:",
+   "Install packages into the current environment, specifying the package channel:",
+   "Update all packages in the current environment:",
+   "Search for a specific package across repositories:",
+   "List all environments:",
+   "Remove unused packages and tarballs from the cache:",
+   "Activate an environment:",
+   "List all installed packages in the currently activated environment:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the snowsql command?",
+  "sentences": [
+   "SnowSQL client for Snowflake's Data Cloud.",
+   "Connect to a specific instance at <https://account.snowflakecomputing.com> (password can be provided in prompt or configuration file):",
+   "Connect to an instance specified by a specific configuration file (defaults to `~/.snowsql/config`):",
+   "Connect to the default instance using a token for multi-factor authentication:",
+   "Execute a single SQL query or SnowSQL command on the default connection (useful in shell scripts):",
+   "Execute commands from a specific file on the default connection:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the age command?",
+  "sentences": [
+   "A simple, modern, and secure file encryption tool.",
+   "See also: `age-keygen`, `age-inspect`.",
+   "Generate an encrypted file that can be decrypted with a passphrase:",
+   "Encrypt a file with one or more public keys entered as literals (repeat the `--recipient` flag to specify multiple public keys):",
+   "Encrypt a file to one or more recipients with their public keys specified in a file (one per line):",
+   "Decrypt a file with a passphrase:",
+   "Decrypt a file with a private key file:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the phpmd command?",
+  "sentences": [
+   "PHP mess detector: check for common potential problems.",
+   "Display a list of available rulesets and formats:",
+   "Scan a file or directory for problems using comma-separated rulesets:",
+   "Specify the minimum priority threshold for rules:",
+   "Include only the specified extensions in analysis:",
+   "Exclude the specified comma-separated directories:",
+   "Output the results to a file instead of `stdout`:",
+   "Ignore the use of warning-suppressive PHPDoc comments:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the p4 command?",
+  "sentences": [
+   "Perforce Version Control System.",
+   "Log in to the Perforce service:",
+   "Create a client:",
+   "Copy files from depot into the client workspace:",
+   "Create or edit changelist description:",
+   "Open a file to edit:",
+   "Open a new file to add it to the depot:",
+   "Display list of files modified by changelist:",
+   "Submit a changelist to the depot:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the opusenc command?",
+  "sentences": [
+   "Convert WAV or FLAC audio to Opus.",
+   "Convert WAV to Opus using default options:",
+   "Convert stereo audio at the highest quality level:",
+   "Convert 5.1 surround sound audio at the highest quality level:",
+   "Convert speech audio at the lowest quality level:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the linode-cli account command?",
+  "sentences": [
+   "Manage Linode accounts.",
+   "View account:",
+   "View account settings:",
+   "Make a payment:",
+   "View account notifications:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the qgis command?",
+  "sentences": [
+   "View, create, and analyze geographic data in a Geographic Information System.",
+   "Supports rasters, vectors, and project files (`.qgs`, `.qgz`, `.qlr`).",
+   "Launch QGIS:",
+   "Open a specific project file:",
+   "Open one or more raster or vector files directly:",
+   "Hide the splash screen on startup:",
+   "Set the initial map extent:",
+   "Run a Python script on load:",
+   "Launch QGIS without restoring plugins:",
+   "Skip prompts for missing layers when opening a project:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the grype command?",
+  "sentences": [
+   "Vulnerability scanner for container images and filesystems.",
+   "Scan a container image:",
+   "Scan an image and display results in a specific format:",
+   "Scan an image, ignoring unfixed vulnerabilities:",
+   "Scan an image and fail on vulnerabilities with a severity at or above the given level:",
+   "Scan a local directory and save the report to a file:",
+   "Update the vulnerability database:",
+   "Display the current database status:",
+   "Display help:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the false command?",
+  "sentences": [
+   "Return a non-zero exit code.",
+   "See also: `true`.",
+   "Return a non-zero exit code:",
+   "Make a command always exit with 1:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the symfony command?",
+  "sentences": [
+   "The console component for the Symfony framework.",
+   "Create a new Symfony project:",
+   "Run a local web server:",
+   "Stop the local web server:",
+   "Check for security issues in the project's dependencies:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the kubectl scale command?",
+  "sentences": [
+   "Set a new size for a deployment, replica set, replication controller, or stateful set.",
+   "Scale a replica set:",
+   "Scale a resource identified by a file:",
+   "Scale a deployment based on current number of replicas:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the ghcid command?",
+  "sentences": [
+   "Simple and efficient CLI IDE for Haskell that reloads code on file changes.",
+   "Continuously displays compile errors, warnings, and test results.",
+   "Start `ghcid` and monitor a Haskell file for changes:",
+   "Start `ghcid` with a specific command, such as loading a Stack or Cabal project:",
+   "Run an action (default `main`) on each file save:",
+   "Set maximum height and width (default to console height and width):",
+   "Write full GHC compiler output to a file:",
+   "Execute REPL commands (eg. `-- $> 1+1`) on each file save:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the hledger balance command?",
+  "sentences": [
+   "A flexible, general purpose \"summing\" report that shows accounts with some kind of numeric data.",
+   "This can be balance changes per period, end balances, budget performance, unrealized capital gains, etc.",
+   "Show the balance change in all accounts from all postings over all time:",
+   "Show the balance change in accounts whose name contains `expenses`, as a tree, summarizing the top two levels only:",
+   "Show expenses each month, and their totals and averages, sorted by total; and their monthly budget goals:",
+   "Show monthly totals, averages, and budget goals for accounts matching the `Expense` type, as a two level tree without squashing boring accounts:",
+   "Show end balances (including from postings before the start date), quarterly in 2024, in accounts whose name contains `assets` or `liabilities`:",
+   "Show quarterly end balances in 2024 for asset and liability accounts, including zero balances, sorted by total, and summarized to three levels:",
+   "Show investment assets' market [V]alue in base currency at the end of each quarter:",
+   "Show unrealized capital gains/losses from market price changes in each quarter, for non-cryptocurrency investment assets:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the csvcut command?",
+  "sentences": [
+   "Filter and truncate CSV files. Like Unix's `cut` command, but for tabular data.",
+   "Included in csvkit.",
+   "Print indices and names of all columns:",
+   "Extract the first and third columns:",
+   "Extract all columns except the fourth one:",
+   "Extract the columns named \"id\" and \"first name\" (in that order):"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the nasm command?",
+  "sentences": [
+   "The Netwide Assembler, a portable 80x86 assembler.",
+   "Assemble `source.asm` into a binary file `source`, in the (default) raw binary format:",
+   "Assemble `source.asm` into a binary file `output_file`, in the specified format:",
+   "List valid output formats (along with basic nasm help):",
+   "Assemble and generate an assembly listing file:",
+   "Add a directory (must be written with trailing slash) to the include file search path before assembling:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the shc command?",
+  "sentences": [
+   "Generic shell script compiler.",
+   "Compile a shell script:",
+   "Compile a shell script and specify an output binary file:",
+   "Compile a shell script and set an expiration date for the executable:",
+   "Compile a shell script and set a message to display upon expiration:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the bun publish command?",
+  "sentences": [
+   "Publish a package to the npm registry.",
+   "Publish the current package to the npm registry:",
+   "Publish a package from a specific directory:",
+   "Publish a scoped package with specific access level:",
+   "Publish a package to a custom registry:",
+   "Simulate what would be published without uploading:",
+   "Publish a package with a specific distribution tag:",
+   "Publish with a one-time password for 2FA-enabled accounts:",
+   "Publish using a specific authentication type:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the vgmstream_cli command?",
+  "sentences": [
+   "Play a wide variety of audio formats used in video games and convert them into `wav`.",
+   "Decode an `adc` file to `wav`. (Default output name is `input.wav`):",
+   "Print metadata without decoding the audio:",
+   "Decode an audio file without loops:",
+   "Decode with three loops, then add a 3s delay followed by a 5s fadeout:",
+   "Convert multiple files to `bgm_(original name).wav` (Default `-o` pattern is `?f.wav`):",
+   "Play the file looping endlessly (`channels` and `rate` must match metadata):"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the GetNPUsers.py command?",
+  "sentences": [
+   "Enumerate Active Directory accounts with Kerberos pre-authentication disabled, which may be susceptible to AS-REP roasting attacks.",
+   "Part of the Impacket suite.",
+   "Enumerate users with Kerberos pre-authentication disabled (default anonymous enumeration):",
+   "Perform AS-REP roasting and dump crackable hashes for offline cracking:",
+   "Authenticate with valid credentials (if anonymous binding is disabled):",
+   "Use pass-the-hash authentication instead of a password:",
+   "Save the output to a file for further analysis:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the select command?",
+  "sentences": [
+   "Bash builtin construct for creating menus.",
+   "Create a menu out of individual words:",
+   "Create a menu from the output of another command:",
+   "Specify the prompt string for `select` and create a menu for picking a file or folder from the current directory:",
+   "Create a menu from a Bash array:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the nix-store command?",
+  "sentences": [
+   "Manipulate or query the Nix store.",
+   "See also: `nix store.3`.",
+   "Collect garbage, such as removing unused paths:",
+   "Hard-link identical files together to reduce space usage:",
+   "Delete a specific store path (must be unused):",
+   "Show all dependencies of a store path (package), in a tree format:",
+   "Calculate the total size of a certain store path with all the dependencies:",
+   "Show all dependents of a particular store path:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the lambo new command?",
+  "sentences": [
+   "A super-powered `laravel new` for Laravel and Valet.",
+   "Create a new Laravel application:",
+   "Install the application in a specific path:",
+   "Include authentication scaffolding:",
+   "Include a specific frontend:",
+   "Install `npm` dependencies after the project has been created:",
+   "Create a Valet site after the project has been created:",
+   "Create a new MySQL database with the same name as the project:",
+   "Open a specific editor after the project has been created:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the gitlint command?",
+  "sentences": [
+   "Git commit message linter checks your commit messages for style.",
+   "Check the last commit message:",
+   "Lint a specific range of commits:",
+   "Use a directory or Python module with extra user-defined rules:",
+   "Start a specific CI job:",
+   "Lint a commit message from a specific file:",
+   "Read staged commit meta-info from the local repository:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the croc command?",
+  "sentences": [
+   "Send and receive files easily and securely over any network.",
+   "Send a file or directory:",
+   "Send a file or directory with a specific passphrase:",
+   "Receive a file or directory on receiving machine:",
+   "Send and connect over a custom relay:",
+   "Receive and connect over a custom relay:",
+   "Host a croc relay on the default ports:",
+   "Display parameters and options for a croc command:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the rustup show command?",
+  "sentences": [
+   "Show installed toolchains, targets, and the version of `rustc`.",
+   "Show all information:",
+   "Show the active toolchain:",
+   "Show the rustup data directory:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the ybacklight command?",
+  "sentences": [
+   "Manage screen backlight brightness.",
+   "See also: `xbacklight`.",
+   "Print current brightness and maximal brightness, shortened and separated by a slash:",
+   "Specify the brightness:",
+   "Increase the brightness by 42 big steps (4200 by default):",
+   "Decrease the brightness by 300:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the pixterm command?",
+  "sentences": [
+   "Image printing in the terminal.",
+   "See also: `chafa`, `catimg`.",
+   "Render a static image directly in the terminal:",
+   "Use the image's original aspect ratio:",
+   "Specify a custom aspect ratio using a specific number of [t]erminal [r]ows and [c]olumns:",
+   "Filter the output with a [m]atte background color and character [d]ithering:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the odpscmd resource command?",
+  "sentences": [
+   "Manage resources in ODPS (Open Data Processing Service).",
+   "[Interactive] Show resources in the current project:",
+   "[Interactive] Add file resource:",
+   "[Interactive] Add archive resource:",
+   "[Interactive] Add `.jar` resource:",
+   "[Interactive] Add `.py` resource:",
+   "[Interactive] Delete resource:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the openssl command?",
+  "sentences": [
+   "OpenSSL cryptographic toolkit.",
+   "Some subcommands such as `req` have their own usage documentation.",
+   "Generate a private key and encrypt the output file using AES-256:",
+   "Generate the corresponding public key from the private key `private.key` using `rsa`:",
+   "Generate a self-signed certificate valid for a specified number of days (365):",
+   "Convert a certificate to `.pem` or `.der` format:",
+   "Check certificate details:",
+   "Generate a certificate signing request (CSR):",
+   "Display help:",
+   "Display version:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the az group command?",
+  "sentences": [
+   "Manage resource groups and template deployments.",
+   "Part of `azure-cli` (also known as `az`).",
+   "Create a new resource group:",
+   "Check if a resource group exists:",
+   "Delete a resource group:",
+   "Wait until a condition of the resource group is met:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the polybar-msg command?",
+  "sentences": [
+   "Control `polybar` using inter-process-messaging (IPC).",
+   "Note: IPC is disabled by default and can be enabled by setting `enable-ipc = true` in the Polybar config.",
+   "Quit the bar:",
+   "Restart the bar in-place:",
+   "Hide the bar (does nothing if the bar is already hidden):",
+   "Show the bar again (does nothing if the bar is not hidden):",
+   "Toggle between hidden/visible:",
+   "Execute a module action (the data string is optional):",
+   "Only send messages to a specific Polybar instance (all instances by default):"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the tectonic command?",
+  "sentences": [
+   "A modern, self-contained TeX/LaTeX engine.",
+   "Compile a standalone TeX/LaTeX file:",
+   "Compile a standalone TeX/LaTeX file with synctex data:",
+   "Initialize a tectonic project in the current directory:",
+   "Initialize a tectonic project in the specified directory:",
+   "Build the project in the current directory:",
+   "Start a watcher to build the project in the current directory on change:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the mongodump command?",
+  "sentences": [
+   "Utility to export the contents of a MongoDB instance.",
+   "Create a dump of all databases (this will place the files inside a directory called \"dump\"):",
+   "Specify an output location for the dump:",
+   "Create a dump of a given database:",
+   "Create a dump of a given collection within a given database:",
+   "Connect to a given host running on a given port and create a dump:",
+   "Create a dump of a given database with a given username; user will be prompted for password:",
+   "Create a dump from a specific instance; host, user, password, and database will be defined in the connection string:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the hg pull command?",
+  "sentences": [
+   "Pull changes from a specified repository to the local repository.",
+   "Pull from the \"default\" source path:",
+   "Pull from a specified source repository:",
+   "Update the local repository to the head of the remote:",
+   "Pull changes even when the remote repository is unrelated:",
+   "Specify a specific revision changeset to pull up to:",
+   "Specify a specific branch to pull:",
+   "Specify a specific bookmark to pull:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the doctl auth command?",
+  "sentences": [
+   "Authenticate `doctl` with API tokens.",
+   "Open a prompt to enter an API token and label its context:",
+   "List authentication contexts (API tokens):",
+   "Switch contexts (API tokens):",
+   "Remove a stored authentication context (API token):",
+   "Show available commands:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the usleep command?",
+  "sentences": [
+   "Delay execution for a specific interval in microseconds.",
+   "Note: This command is deprecated, use `nanosleep` instead.",
+   "See also: `sleep`.",
+   "Delay in microseconds:",
+   "Execute a specific command after a 500,000 microseconds delay:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the az network command?",
+  "sentences": [
+   "Manage Azure Network resources.",
+   "Part of `azure-cli` (also known as `az`).",
+   "List network resources in a region that are used against a subscription quota:",
+   "List all virtual networks in a subscription:",
+   "Create a virtual network:",
+   "Enable accelerated networking for a network interface card:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the xxd command?",
+  "sentences": [
+   "Create a hexadecimal representation (hexdump) from a binary file, or vice-versa.",
+   "See also: `hexyl`, `od`, `hexdump`.",
+   "Generate a hexdump from a binary file and display the output:",
+   "Generate a hexdump from a binary file and save it as a text file:",
+   "Display a more compact output, replacing consecutive zeros (if any) with a star:",
+   "Display the output with 10 columns of one octet (byte) each:",
+   "Display output only up to a length of 32 bytes:",
+   "Display the output in plain mode, without any gaps between the columns:",
+   "Revert a plaintext hexdump back into binary, and save it as a binary file:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the magento command?",
+  "sentences": [
+   "Manage the Magento PHP framework.",
+   "Enable one or more modules:",
+   "Disable one or more modules:",
+   "Update the database after enabling modules:",
+   "Update code and dependency injection configuration:",
+   "Deploy static assets:",
+   "Enable maintenance mode:",
+   "Disable maintenance mode:",
+   "List all available commands:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the zip command?",
+  "sentences": [
+   "Package and compress (archive) files into a Zip archive.",
+   "See also: `unzip`.",
+   "Add files/directories to a specific archive:",
+   "Remove files/directories from a specific archive:",
+   "Archive files/directories excluding specified ones:",
+   "Archive files/directories with a specific compression level (`0` - the lowest, `9` - the highest):",
+   "Create an encrypted archive with a specific password:",
+   "Archive files/directories to a multi-part split Zip archive (e.g. 3 GB parts):",
+   "Print a specific archive contents:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the miniserve command?",
+  "sentences": [
+   "Simple HTTP file server.",
+   "Serve a directory:",
+   "Serve a single file:",
+   "Serve a directory using HTTP basic authentication:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the lb command?",
+  "sentences": [
+   "Manage a blog contained in the current directory.",
+   "Drafts and posts to operate on are selected interactively when running the commands.",
+   "Make a new draft:",
+   "Edit a draft:",
+   "Delete a draft:",
+   "Publish a draft:",
+   "Delete a published post:",
+   "Unpublish a published post to edit it as a draft again:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the tac command?",
+  "sentences": [
+   "Display and concatenate files with lines in reversed order.",
+   "See also: `cat`.",
+   "Concatenate specific files in reversed order:",
+   "Display `stdin` in reversed order:",
+   "Use a specific separator:",
+   "Use a specific `regex` as a separator:",
+   "Attach the separator before instead of after each field:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the msgfmt command?",
+  "sentences": [
+   "Compile message catalog to binary format.",
+   "Compile a file to `messages.mo`:",
+   "Convert a `.po` file to a `.mo` file:",
+   "Display help:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the dirname command?",
+  "sentences": [
+   "Remove trailing filename portion from a path.",
+   "See also: `basename`.",
+   "Calculate the parent directory of a given path:",
+   "Calculate the parent directory of multiple paths:",
+   "Delimit output with a NUL character instead of a newline (useful when combining with `xargs`):"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the az sshkey command?",
+  "sentences": [
+   "Manage SSH public keys with virtual machines.",
+   "Part of `azure-cli` (also known as `az`).",
+   "Create a new SSH key:",
+   "Upload an existing SSH key:",
+   "List all SSH public keys:",
+   "Show information about an SSH public key:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the npm dist-tag command?",
+  "sentences": [
+   "Manage distribution tags on packages.",
+   "List all distribution tags for a package:",
+   "List all distribution tags for the current package:",
+   "Add a distribution tag to a specific package version:",
+   "Remove a distribution tag from a package:",
+   "Add a tag using the configured tag from npm config:",
+   "Add a tag with two-factor authentication:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the eva command?",
+  "sentences": [
+   "Simple calculator REPL, similar to `bc`, with syntax highlighting and persistent history.",
+   "Run the calculator in interactive mode:",
+   "Calculate the result of an expression:",
+   "Calculate an expression forcing the number of decimal places to 5:",
+   "Calculate an expression with sine and cosine:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the tsv-filter command?",
+  "sentences": [
+   "Filter lines of a TSV file by running tests against individual fields.",
+   "Print the lines where a specific column is numerically equal to a given number:",
+   "Print the lines where a specific column is [eq]ual/[n]on [e]qual/[l]ess [t]han/[l]ess than or [e]qual/[g]reater [t]han/[g]reater than or [e]qual to a given number:",
+   "Print the lines where a specific column is [eq]ual/[n]ot [e]qual/part of/not part of a given string:",
+   "Filter for non-empty fields:",
+   "Print the lines where a specific column is empty:",
+   "Print the lines that satisfy two conditions:",
+   "Print the lines that match at least one condition:",
+   "Count matching lines, interpreting first line as a [H]eader:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the fc-cache command?",
+  "sentences": [
+   "Scan font directories to build font cache files.",
+   "Generate font cache files:",
+   "Generate font cache files verbosely:",
+   "Force a rebuild of all font cache files, without checking if cache is up-to-date:",
+   "Erase font cache files, then generate new font cache files:",
+   "Scan a specific directory:",
+   "Scan system-wide directories, skipping the user's home directory:",
+   "Display version:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the pip freeze command?",
+  "sentences": [
+   "List installed packages in requirements format.",
+   "List installed packages:",
+   "Write installed packages to the `requirements.txt` file:",
+   "List installed packages in a virtual environment, excluding globally installed packages:",
+   "List installed packages in the user-site:",
+   "List all packages, including `pip`, `distribute`, `setuptools`, and `wheel` (they are skipped by default):"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the graphml2gv command?",
+  "sentences": [
+   "Convert a graph from `graphml` to `gv` format.",
+   "Converters: `gml2gv`, `gv2gml`, `gv2gxl`, `gxl2gv`, `graphml2gv` & `mm2gv`.",
+   "Convert a graph from `gml` to `gv` format:",
+   "Convert a graph using `stdin` and `stdout`:",
+   "Display help:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the bun outdated command?",
+  "sentences": [
+   "List dependencies that have newer versions available.",
+   "List all outdated dependencies in the current project:",
+   "Check if a specific package is outdated:",
+   "List outdated dependencies matching a `glob` pattern:",
+   "Show outdated dependencies for specific workspaces:",
+   "Recursively check all workspaces in a monorepo:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the jmtpfs command?",
+  "sentences": [
+   "FUSE-based filesystem for accessing MTP devices.",
+   "Mount an MTP device to a directory:",
+   "Set mount options:",
+   "List available MTP devices:",
+   "If multiple devices are present, mount a specific device:",
+   "Unmount MTP device:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the bc command?",
+  "sentences": [
+   "An arbitrary precision calculator language.",
+   "See also: `dc`, `qalc`.",
+   "Start an interactive session:",
+   "Start an interactive session with the standard math library enabled:",
+   "Calculate an expression:",
+   "Execute a script:",
+   "Calculate an expression with the specified scale:",
+   "Calculate a sine/cosine/arctangent/natural logarithm/exponential function using `mathlib`:",
+   "Execute an inline factorial script:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the npm prune command?",
+  "sentences": [
+   "Remove extraneous packages from `node_modules`.",
+   "Note: Extraneous packages are those present in the node_modules folder that are not listed as any package's dependency list.",
+   "Remove all extraneous packages not listed in dependencies:",
+   "Remove extraneous packages and devDependencies (useful for production builds):",
+   "Simulate pruning, showing what would be removed without making any changes:",
+   "Output the changes as JSON:",
+   "Remove specific packages by name:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the wacli sync command?",
+  "sentences": [
+   "Synchronize WhatsApp messages to the local store.",
+   "See also: `wacli auth`, `wacli messages list`.",
+   "Synchronize messages:",
+   "Synchronize messages once and exit:",
+   "Synchronize messages using a custom store:",
+   "Synchronize messages with a custom timeout:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the radare2 command?",
+  "sentences": [
+   "A set of reverse engineering tools.",
+   "Open a file in write mode without parsing the file format headers:",
+   "Debug a program:",
+   "Run a script before entering the interactive CLI:",
+   "[Interactive] Display help text for any command:",
+   "[Interactive] Run a shell command from the interactive CLI:",
+   "[Interactive] Dump raw bytes of current block to a file:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the pamixer command?",
+  "sentences": [
+   "A simple command-line mixer for PulseAudio.",
+   "List all sinks and sources with their corresponding IDs:",
+   "Set the volume to 75% on the default sink:",
+   "Toggle mute on a sink other than the default:",
+   "Increase the volume on default sink by 5%:",
+   "Decrease the volume on a source by 5%:",
+   "Use the allow boost option to increase, decrease, or set the volume above 100%:",
+   "Mute the default sink (use `--unmute` instead to unmute):"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the hurl command?",
+  "sentences": [
+   "Run and test HTTP requests defined in a simple plain text format.",
+   "Powered by `curl`.",
+   "Run HTTP requests from a file:",
+   "Run HTTP requests and set variable to use:",
+   "Run HTTP requests with secret to be redacted on logs and reports:",
+   "Run HTTP requests and inject variables and secret from file:",
+   "Run specific HTTP requests from file, from entry 2 to 5:",
+   "Test HTTP requests from file and generate report in HTML:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the mise command?",
+  "sentences": [
+   "Manage language runtimes like Node.js, Python, Ruby, Go, Java, etc. and various tools.",
+   "List all available plugins:",
+   "Install a plugin:",
+   "List runtime versions available for install:",
+   "Install a specific version of a package:",
+   "Set global version for a package:",
+   "Set local version for a package:",
+   "Set environment variable in configuration:",
+   "Pass plugin options:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the trap command?",
+  "sentences": [
+   "Execute a command upon an event.",
+   "List the commands and the names of the expected events:",
+   "Execute a command when a signal is received:",
+   "Remove commands:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the git help command?",
+  "sentences": [
+   "Display help information about Git.",
+   "Display help about a specific Git subcommand:",
+   "Display help about a specific Git subcommand in a web browser:",
+   "Display a list of all available Git subcommands:",
+   "List the available guides:",
+   "List all possible configuration variables:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the terraform taint command?",
+  "sentences": [
+   "Mark a resource instance as not fully functional to force replacement on next apply.",
+   "Note: This command is deprecated, use `terraform apply -replace` instead.",
+   "See also: `terraform apply`, `terraform untaint`.",
+   "Mark a resource as tainted:",
+   "Mark a resource as tainted, even if the resource is missing:",
+   "Mark a resource as tainted without acquiring a state lock:",
+   "Mark a resource as tainted with a custom lock timeout:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the lex command?",
+  "sentences": [
+   "Lexical analyzer generator.",
+   "Given the specification for a lexical analyzer, generates C code implementing it.",
+   "Note: On most major OSes, this command is an alias for `flex`.",
+   "Generate an analyzer from a Lex file, storing it to the file `lex.yy.c`:",
+   "Specify the output file:",
+   "Compile a C file generated by Lex:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the prowler azure command?",
+  "sentences": [
+   "Assess Azure security best practices, perform audits, compliance checks, and generate reports.",
+   "See also: `prowler aws`, `prowler gcp`, `prowler kubernetes`, `prowler m365`, `prowler github`.",
+   "Run the default set of checks on the current Azure account using Azure CLI authentication:",
+   "Run checks for specific Azure subscriptions:",
+   "Authenticate using a service principal via environment variables:",
+   "Authenticate using browser login and specify a tenant ID:",
+   "Authenticate using a managed identity (e.g. for Azure VM):",
+   "Run checks for selected Azure services:",
+   "Run a specific Azure check:",
+   "Exclude specific checks or services:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the fmtutil command?",
+  "sentences": [
+   "Manage TeX formats and Metafont bases.",
+   "Recreate all format files:",
+   "Create all missing format files:",
+   "List available format configurations:",
+   "Recreate formats built with a specific engine:",
+   "Recreate a specific format:",
+   "Recreate all system format files:",
+   "Recreate all user format files:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the uv init command?",
+  "sentences": [
+   "Create a new Python project.",
+   "Initialize a project in the current directory:",
+   "Initialize a project with a certain name:",
+   "Create a project in a given directory:",
+   "Create a project for a Python library:",
+   "Specify the build system:",
+   "Only create a `pyproject.toml`:",
+   "Set the project description:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the mv command?",
+  "sentences": [
+   "Move or rename files and directories.",
+   "Rename a file or directory when the target is not an existing directory:",
+   "Move a file or directory into an existing directory:",
+   "Move multiple files into an existing directory, keeping the filenames unchanged:",
+   "Do not prompt for confirmation before overwriting existing files:",
+   "Prompt for confirmation interactively before overwriting existing files, regardless of file permissions:",
+   "Do not overwrite existing files at the target:",
+   "Move files in verbose mode, showing files after they are moved:",
+   "Specify target directory so that you can use external tools to gather movable files:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the mullvad command?",
+  "sentences": [
+   "CLI client for Mullvad VPN.",
+   "See also: `fastd`, `ivpn`, `mozillavpn`, `warp-cli`.",
+   "Link your Mullvad account with the specified account number:",
+   "Enable LAN access while VPN is on:",
+   "Select a server in a specific city:",
+   "Select a specific server:",
+   "Establish the VPN tunnel:",
+   "Check status of VPN tunnel:",
+   "Check the account expiration date and obtain the device name:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the autoconf command?",
+  "sentences": [
+   "Generate configuration scripts to automatically configure software source code packages.",
+   "Generate a configuration script from `configure.ac` (if present) or `configure.in` and save this script to `configure`:",
+   "Generate a configuration script from the specified template; output to `stdout`:",
+   "Generate a configuration script from the specified template (even if the input file has not changed) and write the output to a file:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the solo command?",
+  "sentences": [
+   "Interact with Solo hardware security keys.",
+   "List connected Solos:",
+   "Update the currently connected Solo's firmware to the latest version:",
+   "Blink the LED of a specific Solo:",
+   "Generate random bytes using the currently connected Solo's secure random number generator:",
+   "Monitor the serial output of a Solo:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the jj tag command?",
+  "sentences": [
+   "Manage tags in a `jj` repository.",
+   "Some subcommands such as `delete`, `list`, and `set` have their own usage documentation.",
+   "Create a tag pointing to the current working copy revision:",
+   "Create a tag pointing to a specific revision:",
+   "List all tags:",
+   "List tags matching a pattern, sorted by committer date (newest first):",
+   "Move an existing tag to a different revision:",
+   "Delete a tag:",
+   "Delete tags matching a `glob` pattern:",
+   "Display help:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the pbmtext command?",
+  "sentences": [
+   "Render text as a PBM image.",
+   "See also: `pbmtextps`.",
+   "Render a single line of text as a PBM image:",
+   "Render multiple lines of text as a PBM image:",
+   "Render text using a custom font supplied as a PBM file:",
+   "Specify the number of pixels between characters and lines:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the adb shell command?",
+  "sentences": [
+   "Run shell commands on a connected Android device or emulator.",
+   "Start a remote interactive shell on the emulator or device:",
+   "View documentation for showing Android system properties:",
+   "View documentation for the Android package manager:",
+   "View documentations for sending event codes and touchscreen events:",
+   "View documentation for the Android activity manager:",
+   "List documented Android shell commands:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the pulumi logout command?",
+  "sentences": [
+   "Log out of the Pulumi cloud.",
+   "Log out of a specific cloud backend:",
+   "Log out of all backends simultaneously:",
+   "Log out of using local mode:",
+   "Display help:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the ipscan command?",
+  "sentences": [
+   "A fast network scanner designed to be simple to use.",
+   "Also known as Angry IP Scanner.",
+   "Scan a specific IP address:",
+   "Scan a range of IP addresses:",
+   "Scan a range of IP addresses and save the results to a file:",
+   "Scan IPs with a specific set of ports:",
+   "Scan with a delay between requests to avoid network congestion:",
+   "Display help:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the doxygen command?",
+  "sentences": [
+   "A documentation system for various programming languages.",
+   "Generate documentation, using `Doxyfile` as configuration file if it exists:",
+   "Generate a default template configuration file `Doxyfile`:",
+   "Generate a template configuration file:",
+   "Generate documentation using an existing configuration file:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the monodevelop command?",
+  "sentences": [
+   "Cross platform IDE for C#, F#, and more.",
+   "Start MonoDevelop:",
+   "Open a specific file:",
+   "Open a specific file with the caret at a specific position:",
+   "Force opening a new window instead of switching to an existing one:",
+   "Disable redirection of `stdout` and `stderr` to a log file:",
+   "Enable performance monitoring:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the mu command?",
+  "sentences": [
+   "Index and search emails from a local Maildir.",
+   "Initialize the email database, optionally specifying the Maildir directory and email addresses:",
+   "Index new emails:",
+   "Find messages using a specific keyword (in message body, subject, sender, ...):",
+   "Find messages to Alice with subject `jellyfish` containing the words `apples` or `oranges`:",
+   "Find unread messages about words starting with `soc` (the `*` only works at the end of the search term) in the Sent Items folder:",
+   "Find messages from Sam with attached images, between 2 KiB and 2 MiB, written in 2021:",
+   "List contacts with `Bob` in either name or email address:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the googler command?",
+  "sentences": [
+   "Search Google from the command-line.",
+   "Search Google for a keyword:",
+   "Search Google and open the first result in web browser:",
+   "Show `n` search results (default: 10):",
+   "Disable automatic spelling correction:",
+   "Search one site for a keyword:",
+   "Show Google search result in JSON format:",
+   "Perform in-place self-upgrade:",
+   "Display help in interactive mode:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the kdeconnect-cli command?",
+  "sentences": [
+   "Use KDE Connect for sharing files or text to a device, ringing it, unlocking it, and much more.",
+   "List all devices:",
+   "List available (paired and reachable) devices:",
+   "Request pairing with a specific device, specifying its ID:",
+   "Ring a device, specifying its name:",
+   "Share a URL or file with a paired device, specifying its ID:",
+   "Send an SMS with an optional attachment to a specific number:",
+   "Unlock a specific device:",
+   "Simulate a key press on a specific device:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the repomix command?",
+  "sentences": [
+   "Pack a GitHub repository into an AI-friendly file.",
+   "Output custom format:",
+   "Send output to `stdout`:",
+   "Send output to `stdout`, then pipe into another program:",
+   "Output with compression:",
+   "Process specific files:",
+   "Pack a repository from a branch:",
+   "Pack a repository at a specific commit:",
+   "Pack repository using shorthand:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the kubectl rollout command?",
+  "sentences": [
+   "Manage the rollout of a Kubernetes resource (deployments, daemonsets, and statefulsets).",
+   "Start a rolling restart of a resource:",
+   "Watch the rolling update status of a resource:",
+   "Roll back a resource to the previous revision:",
+   "View the rollout history of a resource:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the gst-device-monitor-1.0 command?",
+  "sentences": [
+   "List devices detected by GStreamer.",
+   "List all current devices:",
+   "List all current devices and monitor for any changes:",
+   "List devices of a specific type:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the ppmhist command?",
+  "sentences": [
+   "Print a histogram of the colors present in a PPM image.",
+   "See also: `pgmhist`.",
+   "Generate the histogram for human reading:",
+   "Generate a PPM file of the colormap for the image, with the color histogram as comments:",
+   "Display version:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the vagrant halt command?",
+  "sentences": [
+   "Shut down the running machine Vagrant is managing.",
+   "See also: `vagrant box`, `vagrant plugin`, `vagrant validate`.",
+   "Halt the currently running Vagrant machine gracefully:",
+   "Halt a specific machine by its ID or name gracefully:",
+   "Forcefully halt the current running machine(s) (This can affect multiple running machines if they are part of the same Vagrant environment):",
+   "Forcefully halt a specific machine by its ID or name:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the hexedit command?",
+  "sentences": [
+   "File editor for hexadecimal and ASCII content.",
+   "Open file:",
+   "Display file with sectors:",
+   "Maximize file display:",
+   "Display help:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the far2l command?",
+  "sentences": [
+   "Linux and macOS port of FAR Manager.",
+   "Start FAR2L:",
+   "Start in the terminal (no GUI window):",
+   "Open a directory:",
+   "Display help:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the hostess command?",
+  "sentences": [
+   "Manage the `/etc/hosts` file.",
+   "List domains, target IP addresses, and on/off status:",
+   "Add a domain pointing to your machine to your hosts file:",
+   "Remove a domain from your hosts file:",
+   "Disable a domain (but don't remove it):"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the smbclient command?",
+  "sentences": [
+   "FTP-like client to access SMB/CIFS resources on servers.",
+   "List available shares on a server anonymously:",
+   "Connect to a share (will prompt for a password):",
+   "Connect to a share as a specific user:",
+   "Connect to a share as a specific user with inline password:",
+   "Connect to a share using a specific workgroup:",
+   "Download a file from a specific directory on a share:",
+   "Upload a file to a specific directory on a share:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the az term command?",
+  "sentences": [
+   "Manage marketplace agreement with marketplaceordering.",
+   "Part of `azure-cli` (also known as `az`).",
+   "Print marketplace terms:",
+   "Accept marketplace terms:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the kubectl create command?",
+  "sentences": [
+   "Create a resource from a file or from `stdin`.",
+   "Create a resource using the resource definition file:",
+   "Create a resource from `stdin`:",
+   "Create a deployment:",
+   "Create a deployment with replicas:",
+   "Create a service:",
+   "Create a namespace:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the wpm command?",
+  "sentences": [
+   "Typeracer-like console app for measuring your WPM.",
+   "Start `wpm`:",
+   "Start `wpm` with short texts:",
+   "Start `wpm` using a specific text file:",
+   "Tag your race scores:",
+   "Show score statistics grouped by tags:",
+   "Start `wpm` with monochrome colors:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the units command?",
+  "sentences": [
+   "Convert between two units of measure.",
+   "Run in interactive mode:",
+   "[Interactive] List all units containing a specific string:",
+   "Show the conversion between two simple units:",
+   "Convert between units with quantities:",
+   "Show the conversion between two compound units:",
+   "Show the conversion between units with different dimensions:",
+   "Show the conversion of byte multipliers:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the gcloud info command?",
+  "sentences": [
+   "Display information about the current `gcloud` environment.",
+   "Display `gcloud` environment information:",
+   "Check network connectivity and hidden properties:",
+   "Print the contents of the most recent log file:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the jj bisect command?",
+  "sentences": [
+   "Find a bad revision by bisection.",
+   "Find the first bad revision in a range by running a test command:",
+   "Find the first bad revision using a shell command:",
+   "Find the first good revision instead of the first bad one:",
+   "Find the first revision where a file was added:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the bing-rewards command?",
+  "sentences": [
+   "Automate daily Bing Rewards points.",
+   "Complete both desktop and mobile searches:",
+   "Run 10 searches with mobile user-agent:",
+   "Complete mobile and desktop searches using specified Chrome profile \"Profile 1\":",
+   "Run searches sequentially across multiple Chrome profiles:",
+   "Display help:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the prowler kubernetes command?",
+  "sentences": [
+   "Assess Kubernetes cluster security best practices and configurations.",
+   "See also: `prowler aws`, `prowler azure`, `prowler gcp`, `prowler m365`, `prowler github`.",
+   "Run the default checks using the default kubeconfig location:",
+   "Specify a custom kubeconfig file for scanning:",
+   "Specify a specific Kubernetes context to scan:",
+   "Scan specific namespaces only:",
+   "Run checks for selected Kubernetes services:",
+   "Run a specific Kubernetes check:",
+   "Exclude specific checks or services:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the rustup component command?",
+  "sentences": [
+   "Modify a toolchain's installed components.",
+   "Without the `--toolchain` option `rustup` will use the default toolchain. See `rustup help toolchain` for more information about toolchains.",
+   "Add a component to a toolchain:",
+   "Remove a component from a toolchain:",
+   "List installed and available components for a toolchain:",
+   "List installed components for a toolchain:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the wacli contacts show command?",
+  "sentences": [
+   "Display details of a specific WhatsApp contact.",
+   "See also: `wacli contacts search`, `wacli contacts refresh`.",
+   "Display details for a specific contact in JSON format:",
+   "Display details using a custom store:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the Rscript command?",
+  "sentences": [
+   "Run a script with the R programming language.",
+   "Run a script:",
+   "Run a script in vanilla mode (i.e. a blank session that doesn't save the workspace at the end):",
+   "Execute one or more R expressions:",
+   "Display version:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the npm star command?",
+  "sentences": [
+   "Mark a package as favorite.",
+   "Star a public package from the default registry:",
+   "Star a package within a specific scope:",
+   "Star a package from a specific registry:",
+   "Star a private package that requires authentication:",
+   "Star a package by providing an OTP for two-factor authentication:",
+   "Star a package with detailed logging:",
+   "List all your starred packages:",
+   "List your starred packages from a specific registry:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the cargo remove command?",
+  "sentences": [
+   "Remove dependencies from a Rust project's `Cargo.toml` manifest.",
+   "Remove a dependency from the current project:",
+   "Remove a development or build dependency:",
+   "Remove a dependency of the given target platform:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the mpijavac command?",
+  "sentences": [
+   "Open MPI compiler wrapper for Java.",
+   "See also: `mpirun`.",
+   "Compile a Java source file:",
+   "Pass application-specific classpaths to compiler:",
+   "Show the flags necessary to build MPI Java applications:",
+   "Show the flags necessary to compile MPI Java applications:",
+   "Show full invoked Java compiler command line:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the krita command?",
+  "sentences": [
+   "A sketching and painting program designed for digital artists.",
+   "See also: `gimp`.",
+   "Start Krita:",
+   "Open specific files:",
+   "Start without a splash screen:",
+   "Start with a specific workspace:",
+   "Start in fullscreen mode:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the webtorrent command?",
+  "sentences": [
+   "The interface for WebTorrent.",
+   "Supports magnets, URLs, info hashes, and `.torrent` files.",
+   "Download a torrent:",
+   "Stream a torrent to VLC media player:",
+   "Stream a torrent to a Digital Living Network Alliance (DLNA) device:",
+   "Display a list of files for a specific torrent:",
+   "Specify a file index from the torrent to download:",
+   "Seed a specific file or directory:",
+   "Create a new torrent file for the specified file path:",
+   "Display information for a magnet URI or `.torrent` file:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the ng serve command?",
+  "sentences": [
+   "Build and serve the application, rebuilding on file changes.",
+   "Start the application:",
+   "Start the application and open it in a browser:",
+   "Start the application on port `4201`:",
+   "Start the application and listen on all network interfaces:",
+   "Start the application using HTTPS:",
+   "Start the application with verbose logging:",
+   "Rebuild the application when files change:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the ipaggcreate command?",
+  "sentences": [
+   "Produce aggregate statistics of TCP/IP dumps.",
+   "Count the number of packets sent from each source address appearing in a PCAP file:",
+   "Group and count packets read from a network interface by IP packet length:",
+   "Count the number of bytes sent between each address pair appearing in a PCAP file:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the wpaclean command?",
+  "sentences": [
+   "Clean capture files to get only the 4-way handshake and a beacon.",
+   "Part of Aircrack-ng network software suite.",
+   "Clean capture and save only the 4-way handshake and a beacon in the result:",
+   "Clean multiple captures and save 4-way handshakes and beacons in the result:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the pip debug command?",
+  "sentences": [
+   "Display debug information about the current pip environment and configuration.",
+   "Intended for debugging; options and output may change without notice.",
+   "Show general debug information:",
+   "Show debug information for a specific platform:",
+   "Show debug information for a specific Python version:",
+   "Show debug information for a specific Python implementation:",
+   "Show debug information for a specific ABI:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the ffmpeg command?",
+  "sentences": [
+   "Video conversion tool.",
+   "See also: `gst-launch-1.0`.",
+   "Extract the sound from a video and save it as MP3:",
+   "Transcode a FLAC file to Red Book CD format (44100Hz, 16bit):",
+   "Save a video as GIF, scaling the height to 1000px and setting framerate to 15:",
+   "Combine numbered images (`frame_1.jpg`, `frame_2.jpg`, etc.) into a video or GIF:",
+   "Trim a video from a given start time mm:ss to an end time mm2:ss2 (omit the -to flag to trim till the end):",
+   "Convert AVI video to MP4. AAC Audio @ 128kbit, h264 Video @ CRF 23:",
+   "Remux MKV video to MP4 without re-encoding audio or video streams:",
+   "Convert MP4 video to VP9 codec. For the best quality, use a CRF value (recommended range 15-35) and -b:v MUST be 0:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the crane ls command?",
+  "sentences": [
+   "List the tags in a repository.",
+   "List the tags:",
+   "Print the full image reference:",
+   "Omit digest tags:",
+   "Display help:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the sf command?",
+  "sentences": [
+   "A powerful command-line interface that simplifies development and build automation when working with your Salesforce org.",
+   "Authorize a Salesforce Organization:",
+   "List all authorized organizations:",
+   "Open a specific organization in the default web browser:",
+   "Display information about a specific organization:",
+   "Push source metadata to an Organization:",
+   "Pull source metadata from an Organization:",
+   "Generate a password for the organization's logged-in user:",
+   "Assign a permission set for the organization's logged-in user:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the rename command?",
+  "sentences": [
+   "Rename a file or group of files with a `regex`.",
+   "WARNING: This command will overwrite files without prompting unless the `-n` option is used.",
+   "Note: This page refers to the Perl version, also known as `file-rename`.",
+   "Replace `from` with `to` in the filenames of the specified files:",
+   "Simulate running the program without doing anything:",
+   "Change the extension:",
+   "Change to lowercase (use `-f` in case-insensitive filesystems):",
+   "Capitalize first letter of every word in the name:",
+   "Replace spaces with underscores:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the tig command?",
+  "sentences": [
+   "A configurable `ncurses`-based TUI for Git.",
+   "See also: `gitui`, `git-gui`.",
+   "Show the sequence of commits starting from the current one in reverse chronological order:",
+   "Show the history of a specific branch:",
+   "Show the history of specific files or directories:",
+   "Show the difference between two references (such as branches or tags):",
+   "Browse `git blame` interactively (press `<,>` to jump to parent):",
+   "Display commits from all branches and stashes:",
+   "Start in stash view, displaying all saved stashes:",
+   "Display help in TUI:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the microsoft-edge command?",
+  "sentences": [
+   "Modern web browser developed by Microsoft based on the Chromium web browser developed by Google.",
+   "This command is available instead as `msedge` for Windows.",
+   "Note: Additional command arguments from `chromium` may also be usable to control Microsoft Edge.",
+   "Open a specific URL or file:",
+   "Open in InPrivate mode:",
+   "Open in a new window:",
+   "Open in application mode (without toolbars, URL bar, buttons, etc.):",
+   "Use a proxy server:",
+   "Open with a custom profile directory:",
+   "Open without CORS validation (useful to test an API):",
+   "Open with a DevTools window for each tab opened:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the ng update command?",
+  "sentences": [
+   "Update an Angular workspace and its dependencies.",
+   "Update all dependencies in the workspace:",
+   "Update a specific package:",
+   "Update multiple packages:",
+   "Ignore peer dependency version mismatches:",
+   "Allow updating when the repository contains modified or untracked files:",
+   "Update to prerelease versions, including beta and release candidates:",
+   "Display additional details about internal operations:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the testdisk command?",
+  "sentences": [
+   "Scan and repair disk partitions.",
+   "See also: `photorec`, `fdisk`.",
+   "Start TestDisk on a specific device:",
+   "Start TestDisk on a disk image:",
+   "Start TestDisk and create a log file (`testdisk.log`):",
+   "List current partitions:",
+   "Display version:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the doctl databases pool command?",
+  "sentences": [
+   "Manage connection pools for your database cluster.",
+   "Run a `doctl databases pool` command with an access token:",
+   "Retrieve information about a database connection pool:",
+   "List connection pools for a database cluster:",
+   "Create a connection pool for a database:",
+   "Delete a connection pool for a database:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the az storage command?",
+  "sentences": [
+   "Manage Azure Cloud Storage resources.",
+   "Part of `azure-cli` (also known as `az`).",
+   "Create a storage account specifying a location:",
+   "List all storage accounts in a resource group:",
+   "List the access keys for a storage account:",
+   "Delete a storage account:",
+   "Update the minimum tls version setting for a storage account:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the hashid command?",
+  "sentences": [
+   "Python3 program that identifies data and password hashes.",
+   "Identify hashes from `stdin` (through typing, copying and pasting, or piping the hash into the program):",
+   "Identify one or more hashes:",
+   "Identify hashes on a file (one hash per line):",
+   "Show all possible hash types (including salted hashes):",
+   "Show `hashcat`'s mode number and `john`'s format string of the hash types:",
+   "Save output to a file instead of printing to `stdout`:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the pixiecore command?",
+  "sentences": [
+   "Manage the network booting of machines.",
+   "Start a PXE boot server which provides a `netboot.xyz` boot image:",
+   "Start a new PXE boot server which provides an Ubuntu boot image:",
+   "List all available boot images for quick mode:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the odpscmd auth command?",
+  "sentences": [
+   "User authorities in ODPS (Open Data Processing Service).",
+   "[Interactive] Add a user to the current project:",
+   "[Interactive] Grant a set of authorities to a user:",
+   "[Interactive] Show authorities of a user:",
+   "[Interactive] Create a user role:",
+   "[Interactive] Grant a set of authorities to a role:",
+   "[Interactive] Describe authorities of a role:",
+   "[Interactive] Grant a role to a user:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the nth command?",
+  "sentences": [
+   "Name That Hash - Instantly name the type of any hash.",
+   "Name a hash:",
+   "Name hashes in a file:",
+   "Print in JSON format:",
+   "Decode hash in Base64 before naming it:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the zapier init command?",
+  "sentences": [
+   "Initialize a new Zapier integration.",
+   "Initialize a new Zapier integration:",
+   "Initialize a new Zapier integration with a specific template:",
+   "Show extra debugging output:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the git summary command?",
+  "sentences": [
+   "Display information about a Git repository.",
+   "Part of `git-extras`.",
+   "Display data about a Git repository:",
+   "Display data about a Git repository since a commit-ish:",
+   "Display data about a Git repository, merging committers using different emails into 1 statistic for each author:",
+   "Display data about a Git repository, showing the number of lines modified by each contributor:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the gnuplot command?",
+  "sentences": [
+   "A graph plotter that outputs in several formats.",
+   "Start the interactive graph plotting shell:",
+   "Plot the graph for the specified graph definition file:",
+   "Set the output format by executing a command before loading the definition file:",
+   "Persist the graph plot preview window after gnuplot exits:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the bfg command?",
+  "sentences": [
+   "Remove large files or passwords from Git history like `git filter-branch`.",
+   "Note: If your repository is connected to a remote, you will need to force push to it.",
+   "Remove a file with sensitive data but leave the latest commit untouched:",
+   "Remove all text mentioned in the specified file wherever it can be found in the repository's history:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the aft-mtp-cli command?",
+  "sentences": [
+   "Interact with MTP devices.",
+   "List connected devices:",
+   "Connect to a specific device by name:",
+   "Show debug output:",
+   "Start interactive mode:",
+   "Execute commands from a file in batch mode:",
+   "Display help:",
+   "Display version:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the fd command?",
+  "sentences": [
+   "Find entries in the filesystem.",
+   "See also: `find`, `regex`.",
+   "Recursively find files matching a specific pattern in the current directory:",
+   "Find files in a specific directory:",
+   "Find files with a specific extension:",
+   "Find only directories matching a specific pattern:",
+   "Include ignored and hidden files in the search:",
+   "Exclude files that match a specific `glob` pattern:",
+   "Execute a command on each search result returned:",
+   "Find files only in the current directory:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the whatweb command?",
+  "sentences": [
+   "Next-generation web scanner.",
+   "Scan websites/targets for web technologies:",
+   "Read targets/websites from a file:",
+   "Scan a website/target in verbose mode:",
+   "Run an aggressive scan on a website:",
+   "Scan a network and suppress errors:",
+   "List plugins:",
+   "List plugin details:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the mediainfo command?",
+  "sentences": [
+   "Display metadata from video and audio files.",
+   "Display metadata for a given file in the console:",
+   "Store the output to a given file along with displaying in the console:",
+   "List metadata attributes that can be extracted:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the zeroclaw channel command?",
+  "sentences": [
+   "Manage channels (Telegram, Discord, Slack, etc.) for ZeroClaw.",
+   "List all configured channels:",
+   "Start all configured channels:",
+   "Run health checks for configured channels:",
+   "Add a new channel:",
+   "Remove a channel:",
+   "Display help:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the kubeadm command?",
+  "sentences": [
+   "Interface for creating and managing Kubernetes clusters.",
+   "Create a Kubernetes control plane:",
+   "Bootstrap a Kubernetes worker node and join it to a cluster:",
+   "Create a new bootstrap token with a TTL of 12 hours:",
+   "Check if the Kubernetes cluster is upgradeable and which versions are available:",
+   "Upgrade Kubernetes cluster to a specified version:",
+   "View the kubeadm ConfigMap containing the cluster's configuration:",
+   "Revert changes made to the host by 'kubeadm init' or 'kubeadm join':"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the npm completion command?",
+  "sentences": [
+   "Enable or set up tab-completion for npm commands.",
+   "Enable tab-completion for the current shell session:",
+   "Add completion to the shell profile (Bash):",
+   "Add completion to the shell profile (Zsh):",
+   "Write completions script to a specific file:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the w command?",
+  "sentences": [
+   "Display who is logged in and their processes.",
+   "See also: `who`, `users`.",
+   "Display information about all users who are currently logged in:",
+   "Display information about a specific user:",
+   "Display logged-in user information without a header:",
+   "Display information without including the login, JCPU, and PCPU columns:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the kate command?",
+  "sentences": [
+   "KDE's advanced text editor.",
+   "Open specific files:",
+   "Open specific remote files:",
+   "Create a new editor instance even if one is already open:",
+   "Open a file with the cursor at the specific line:",
+   "Open a file with the cursor at the specific line and column:",
+   "Create a file from `stdin`:",
+   "Display help:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the perldoc command?",
+  "sentences": [
+   "Look up Perl documentation in `.pod` format.",
+   "View documentation for a builtin [f]unction, a [v]ariable, or an [a]PI:",
+   "Search in the [q]uestion headings of Perl FAQ:",
+   "Send output directly to `stdout` (by default, it is send to a pager):",
+   "Specify the language code of the desired translation:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the docker compose start command?",
+  "sentences": [
+   "Start existing containers for services.",
+   "Start existing containers for all services:",
+   "Start existing containers for one or more services:",
+   "Simulate starting existing containers:",
+   "Start existing containers and wait for services to be running or healthy:",
+   "Start existing containers and wait up to a specified number of seconds:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the apkeep command?",
+  "sentences": [
+   "Download APK files from various sources.",
+   "Download an APK file to the specified directory:",
+   "List all available versions for download:",
+   "Download a specific version of an APK file:",
+   "Specify a store to download from:",
+   "Display help:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the jj file annotate command?",
+  "sentences": [
+   "Show the source change for each line of a target file in a `jj` repository.",
+   "Annotate a file line by line in the working copy:",
+   "Annotate a file starting at a specific revision:",
+   "Annotate a file using a custom template:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the poetry new command?",
+  "sentences": [
+   "Create a new Poetry project in a specific directory.",
+   "Create a new project (defaults to `src` layout):",
+   "Create a new project asking for configuration details interactively:",
+   "Create a new project with a specific package name:",
+   "Create a new project using the flat layout (without the `src` directory):",
+   "Create a new project with a specific author:",
+   "Create a new project with a specific README format:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the pstopnm command?",
+  "sentences": [
+   "Convert a PostScript file to a PNM image.",
+   "Convert a PS file to PNM images, storing page N of the input to `path/to/fileN.ppm`:",
+   "Explicitly specify the output format:",
+   "Specify the resolution of the output in dots per inch:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the qwen command?",
+  "sentences": [
+   "Launch an interactive prompt with Qwen3-Coder.",
+   "See also: `gemini`.",
+   "Start a REPL session to chat interactively:",
+   "Send the output of another command to Qwen and exit immediately:",
+   "Override the default model (default: qwen3-coder-max):",
+   "Run inside a sandbox container:",
+   "Execute a prompt then stay in interactive mode:",
+   "Include all files in context:",
+   "Show memory usage in status bar:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the mupdf command?",
+  "sentences": [
+   "A lightweight PDF, XPS, and E-book viewer.",
+   "Open a PDF on the first page:",
+   "Open a PDF on page 3:",
+   "Open a password secured PDF:",
+   "Open a PDF with an initial zoom level, specified as DPI, of 72:",
+   "Open a PDF with inverted color:",
+   "Open a PDF tinted red #FF0000 (hexadecimal color syntax RRGGBB):",
+   "Open a PDF with a level of anti-aliasing (0 = off):"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the tmpmail command?",
+  "sentences": [
+   "A temporary email right from your terminal written in POSIX sh.",
+   "Create a temporary inbox:",
+   "List messages and their numeric ID:",
+   "Display the most recent received email:",
+   "Open a specific message:",
+   "View email as raw text without HTML tags:",
+   "Open email with a specific browser (default is w3m):"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the mcat command?",
+  "sentences": [
+   "Parse, convert, and preview files (including Markdown), directories, images, and videos.",
+   "Display the contents of a file:",
+   "Display a Markdown file with a specific theme:",
+   "Display an image or video inline:",
+   "Convert a file to a specific format (e.g. `html`, `md`, `image`):",
+   "List the contents of a directory:",
+   "List the contents of a directory, including hidden files:",
+   "Display content without paging:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the lpass command?",
+  "sentences": [
+   "Interface for the LastPass password manager.",
+   "Log in to your LastPass account, by entering your master password when prompted:",
+   "Show login status:",
+   "List all sites grouped by category:",
+   "Generate a new password for gmail.com with the identifier `myinbox` and add to LastPass:",
+   "Show password for a specified entry:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the chown command?",
+  "sentences": [
+   "Change user and group ownership of files and directories.",
+   "See also: `chgrp`.",
+   "Change the owner user of a file/directory:",
+   "Change the owner user and group of a file/directory:",
+   "Change the owner user and group to both have the name `user`:",
+   "Change the group of a file to a group that the current user belongs to:",
+   "Recursively change the owner of a directory and its contents:",
+   "Change the owner of a symbolic link:",
+   "Change the owner of a file/directory to match a reference file:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the quilt command?",
+  "sentences": [
+   "Manage a series of patches.",
+   "Import an existing patch from a file:",
+   "Create a new patch:",
+   "Add a file to the current patch:",
+   "After editing the file, refresh the current patch with the changes:",
+   "Apply all the patches in the series file:",
+   "Remove all applied patches:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the watchman command?",
+  "sentences": [
+   "A service that watches files, and triggers actions when changes occur.",
+   "Infer the root directory of the project containing the specified directory, and watch its files and sub-folders for changes:",
+   "Add a trigger to run a command when files with a specified filename pattern in a watched directory change:",
+   "List all watched directories:",
+   "Delete a watch on a directory and its associated triggers:",
+   "Delete all watched directories and triggers:",
+   "List all triggers on a watched directory:",
+   "Delete a trigger from a watched directory:",
+   "Temporarily stop `watchman`, until the next time you call a `watchman` command:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the dep command?",
+  "sentences": [
+   "Deploy PHP applications.",
+   "Note: The Go command `dep` with the same name is deprecated and archived.",
+   "Interactively initialize deployer in the local path (use a framework template with `--template=template`):",
+   "Deploy an application to a remote host:",
+   "Roll back to the previous working release:",
+   "Connect to a remote host via SSH:",
+   "List commands:",
+   "Run any arbitrary command on the remote hosts:",
+   "Display help for a command:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the packer command?",
+  "sentences": [
+   "Build automated machine images.",
+   "Build an image:",
+   "Check the syntax of a Packer image config:",
+   "Format a Packer image config:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the cdecl command?",
+  "sentences": [
+   "Compose and decode C and C++ type declarations.",
+   "Compose English phrase into C declaration, and create [c]ompilable output (include `;` and `{}`):",
+   "Explain C declaration in English:",
+   "Cast a variable to another type:",
+   "Run in [i]nteractive mode:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the sfdk build-shell command?",
+  "sentences": [
+   "Execute custom steps in build engine.",
+   "See also: `sfdk config`, `sfdk build-init`.",
+   "Launch interactive shell in the build engine:",
+   "Run a specified command in the build shell:",
+   "Launch interactive shell in the build engine in maintenance mode, when inspecting or modifying the build environment:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the rdfind command?",
+  "sentences": [
+   "Find files with duplicate content and get rid of them.",
+   "Identify all duplicates in a given directory and output a summary:",
+   "Replace all duplicates with hardlinks:",
+   "Replace all duplicates with symlinks/soft links:",
+   "Delete all duplicates and do not ignore empty files:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the volta command?",
+  "sentences": [
+   "A JavaScript Tool Manager that installs Node.js runtimes, npm and Yarn package managers, or any binaries from npm.",
+   "List all installed tools:",
+   "Install the latest version of a tool:",
+   "Install a specific version of a tool:",
+   "Choose a tool version for a project (will store it in `package.json`):",
+   "Display help:",
+   "Display help for a subcommand:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the avrdude command?",
+  "sentences": [
+   "Driver program for Atmel AVR microcontrollers programming.",
+   "[r]ead the flash ROM of an AVR microcontroller with a specific [p]art ID:",
+   "[w]rite to the flash ROM AVR microcontroller:",
+   "List available AVR devices:",
+   "List available AVR programmers:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the jenv command?",
+  "sentences": [
+   "Manage the `$JAVA_HOME` environment variable.",
+   "Add a Java version to jEnv:",
+   "Display the current JDK version used:",
+   "Display all managed JDKs:",
+   "Set the global JDK version:",
+   "Set the JDK version for the current shell session:",
+   "Enable a jEnv plugin:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the mvn install command?",
+  "sentences": [
+   "Install third-party Maven dependencies and build the project.",
+   "Compile, test, package, and install the project into the local repository:",
+   "Skip tests during installation:",
+   "Force update of dependencies before installing:",
+   "Skip test compilation and execution:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the rawtoppm command?",
+  "sentences": [
+   "Convert a raw RGB stream to a PPM image.",
+   "Convert a raw RGB stream to a PPM image:",
+   "Convert a raw RGB stream in which the pixels come bottom-first instead of top-first to a PPM image:",
+   "Ignore the first n bytes of the specified file:",
+   "Ignore the last m bytes of each row in the specified file:",
+   "Specify the order of color components for each pixel:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the flux reconcile command?",
+  "sentences": [
+   "Trigger a reconciliation of Flux sources and resources.",
+   "Trigger reconciliation of a GitRepository source:",
+   "Trigger reconciliation of a Kustomization:",
+   "Trigger reconciliation of a Kustomization and its source:",
+   "Trigger reconciliation of a HelmRelease:",
+   "Trigger reconciliation of a HelmRelease and its source:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the live-server command?",
+  "sentences": [
+   "A simple development HTTP server with live reload capability.",
+   "Serve an `index.html` file and reload on changes:",
+   "Specify a port (default is 8080) from which to serve a file:",
+   "Specify a given file to serve:",
+   "Proxy all requests for ROUTE to URL:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the calligrastage command?",
+  "sentences": [
+   "Calligra's presentation application.",
+   "See also: `calligraflow`, `calligrasheets`, `calligrawords`, `karbon`.",
+   "Launch the presentation application:",
+   "Open a specific presentation:",
+   "Create a new document from a template file:",
+   "Launch Calligra Stage with an interactive dialog to print the document:",
+   "Launch Calligra Stage with an interactive dialog to export the document to PDF:",
+   "Launch Calligra Stage and export document to PDF to a specific file:",
+   "Display help or version:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the az image command?",
+  "sentences": [
+   "Manage custom Virtual Machine Images in Azure.",
+   "Part of `azure-cli` (also known as `az`).",
+   "List the custom images under a resource group:",
+   "Create a custom image from managed disks or snapshots:",
+   "Delete a custom image:",
+   "Show details of a custom image:",
+   "Update custom images:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the uuencode command?",
+  "sentences": [
+   "Encode binary files into ASCII for transport via mediums that only support simple ASCII encoding.",
+   "Encode a file and print the result to `stdout`:",
+   "Encode a file and write the result to a file:",
+   "Encode a file using Base64 instead of the default uuencode encoding and write the result to a file:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the tgutil command?",
+  "sentences": [
+   "Manage a Telegram account.",
+   "See also: `tgcloud`, `tgsend`, `tginfo`.",
+   "Edit the last text message on a chat with new text:",
+   "Edit all text messages that contain `current_text` with `new_text`:",
+   "Delete the last text message on a chat with search value:",
+   "Delete all messages containing the `query` value:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the gvcolor command?",
+  "sentences": [
+   "Colorize a ranked digraph with a range of colors.",
+   "Graphviz filters: `acyclic`, `bcomps`, `comps`, `edgepaint`, `gvcolor`, `gvpack`, `mingle`, `nop`, `sccmap`, `tred`, and `unflatten`.",
+   "Colorize one or more ranked digraph (that were already processed by `dot`):",
+   "Lay out a graph and colorize it, then convert to a PNG image:",
+   "Display help:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the deno fmt command?",
+  "sentences": [
+   "Format source files.",
+   "Format all supported files in the current directory recursively:",
+   "Format specific files or directories:",
+   "Check formatting without modifying files:",
+   "Watch for changes and automatically format files:",
+   "Format files while ignoring a specific directory:",
+   "Format code from `stdin` and print the result to `stdout`:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the skicka command?",
+  "sentences": [
+   "Manage your Google Drive.",
+   "Upload a file/folder to Google Drive:",
+   "Download a file/folder from Google Drive:",
+   "List files:",
+   "Show amount of space used by children folders:",
+   "Create a folder:",
+   "Delete a file:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the vipe command?",
+  "sentences": [
+   "Run a text editor in the middle of a UNIX pipeline.",
+   "Edit the output of `command1` before piping it into `command2`:",
+   "Buffer the output of `command1` in a temporary file with the specified file extension in order to aid syntax highlighting:",
+   "Use the specified text editor:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the xml edit command?",
+  "sentences": [
+   "Edit an XML document.",
+   "Delete elements matching an XPATH from an XML document:",
+   "Move an element node of an XML document from XPATH1 to XPATH2:",
+   "Rename all attributes named \"id\" to \"ID\":",
+   "Rename sub-elements of the element \"table\" that are named \"rec\" to \"record\":",
+   "Update the XML table record with \"id=3\" to the value \"id=5\":",
+   "Display help:"
+  ],
+  "feats": null
+ },
+ {
+  "question": "How do I use the aws-vault command?",
+  "sentences": [
+   "A vault for securely storing and accessing AWS credentials in development environments.",
+   "Add credentials to the secure keystore:",
+   "Execute a command with AWS credentials in the environment:",
+   "Open a browser window and log in to the AWS Console:",
+   "List profiles, along with their credentials and sessions:",
+   "Rotate AWS credentials:",
+   "Remove credentials from the secure keystore:"
+  ],
+  "feats": null
+ }
+]
