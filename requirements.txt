@@ -1,0 +1,13 @@
+torch
+transformers
+sentence-transformers
+faiss-cpu
+spacy
+scikit-learn
+pandas
+numpy
+pypdf
+fpdf2
+langdetect
+gradio
+matplotlib
